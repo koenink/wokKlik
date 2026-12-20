@@ -27,6 +27,8 @@ jobs:
           path: ~/.m2/repository/org/robolectric
           key: robolectric-${{ hashFiles('build.gradle.kts') }}
       - run: python3 -m unittest discover -q
+      - name: Make Gradle wrapper executable
+        run: chmod +x gradlew
       - run: >-
           ./gradlew testTypedDebugUnitTest testAssistantDebugUnitTest testControlDebugUnitTest
           createTypedDebugUnitTestCoverageReport createAssistantDebugUnitTestCoverageReport createControlDebugUnitTestCoverageReport
