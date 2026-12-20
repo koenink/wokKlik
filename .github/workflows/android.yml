@@ -1,0 +1,235 @@
+name: Android
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'website/**'
+      - '**/*.md'
+      - '.github/workflows/pages.yml'
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v6
+      - uses: actions/cache@v6
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: robolectric-${{ hashFiles('build.gradle.kts') }}
+      - run: python3 -m unittest discover -q
+      - run: >-
+          ./gradlew testTypedDebugUnitTest testAssistantDebugUnitTest testControlDebugUnitTest
+          createTypedDebugUnitTestCoverageReport createAssistantDebugUnitTestCoverageReport createControlDebugUnitTestCoverageReport
+          assembleDebug assembleTypedDebugAndroidTest assembleAssistantDebugAndroidTest assembleControlDebugAndroidTest
+          lintTypedDebug lintAssistantDebug lintControlDebug
+      - name: Check packaged permission sets
+        run: |
+          for apk in build/outputs/apk/{typed,assistant,control}/debug/*.apk
+          do
+            permissions=$("$ANDROID_HOME/build-tools/36.0.0/aapt" dump permissions "$apk")
+            echo "$permissions"
+            actual=$(awk -F"'" '/uses-permission/{print $2}' <<< "$permissions")
+            if [[ "$apk" == */control/* ]]
+            then
+              expected=$(printf '%s\n' android.permission.ACCESS_NETWORK_STATE android.permission.FOREGROUND_SERVICE \
+                android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION android.permission.FOREGROUND_SERVICE_MICROPHONE android.permission.INTERNET \
+                android.permission.RECORD_AUDIO com.google.android.apps.aicore.service.BIND_SERVICE \
+                dev.freedive.control.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION)
+              test "$(sort <<< "$actual")" = "$expected"
+            elif [[ "$apk" == */assistant/* ]]
+            then
+              test "$actual" = android.permission.RECORD_AUDIO
+            else
+              test -z "$actual"
+            fi
+          done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: freedive-debug
+          path: |
+            build/outputs/apk/typed/debug/*.apk
+            build/outputs/apk/assistant/debug/*.apk
+            build/outputs/apk/control/debug/*.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          name: freedive-tests
+          path: |
+            build/outputs/apk/androidTest/typed/debug/*.apk
+            build/outputs/apk/androidTest/assistant/debug/*.apk
+            build/outputs/apk/androidTest/control/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/upload-artifact@v7
+        with:
+          name: freedive-coverage
+          path: build/reports/coverage
+          if-no-files-found: error
+          retention-days: 7
+  devices:
+    name: ${{ matrix.suite }}
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - suite: debug
+            api: 35
+          - suite: typed-android-8
+            api: 26
+          - suite: control-android-12
+            api: 31
+          - suite: control-android-15
+            api: 35
+            image: default
+            gpu: lavapipe
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: freedive-debug
+          path: build/outputs/apk
+      - uses: actions/download-artifact@v8
+        with:
+          name: freedive-tests
+          path: build/outputs/apk/androidTest
+      - name: Enable emulator acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Retry interrupted emulator and system image downloads
+        timeout-minutes: 6
+        env:
+          IMAGE: "system-images\x3Bandroid-${{ matrix.api }}\x3B${{ matrix.image || 'google_apis' }}\x3Bx86_64"
+        run: |
+          for delay in 0 5 15
+          do
+            sleep "$delay"
+            if "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install emulator "$IMAGE" < <(yes) > /dev/null
+            then
+              exit 0
+            fi
+            echo "::warning::Android SDK download failed for $IMAGE"
+          done
+          exit 1
+      - uses: reactivecircus/android-emulator-runner@v2
+        if: matrix.suite == 'debug'
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          profile: pixel_6
+          target: google_apis
+          cores: 4
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -skin 720x1600 -camera-back none -camera-front none
+          disable-animations: true
+          script: |
+            adb shell wm density 280
+            timeout 150 bash .github/prepare-emulator.sh
+            adb shell settings put secure show_ime_with_hard_keyboard 1
+            adb install build/outputs/apk/typed/debug/*.apk
+            python3 smoke.py
+            adb install build/outputs/apk/assistant/debug/*.apk
+            adb install build/outputs/apk/androidTest/typed/debug/*.apk
+            adb install build/outputs/apk/androidTest/assistant/debug/*.apk
+            adb shell cmd role add-role-holder android.app.role.ASSISTANT dev.freedive.assistant
+            python3 smoke.py --check-assistant
+            adb shell am instrument -w -r -e guide true -e notClass dev.freedive.InteractionTimingTest,dev.freedive.SuggestionTimingTest dev.freedive.test/androidx.test.runner.AndroidJUnitRunner | tee typed-tests.log
+            test "$(grep -c '^INSTRUMENTATION_STATUS_CODE: -' typed-tests.log)" = 0
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.DemoOutcomeTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.SuggestionUiTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.CommandToolsTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.HandoffIntentTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.QuickAccessTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.ConversionUiTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.GuidePagesTest[[:space:]]*$' typed-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: test=switchingAfterPointingClearsTheGuide[[:space:]]*$' typed-tests.log
+            grep -E '^OK \([1-9][0-9]* tests?\)' typed-tests.log
+            adb shell am instrument -w -r -e notClass dev.freedive.InteractionTimingTest dev.freedive.assistant.test/androidx.test.runner.AndroidJUnitRunner | tee assistant-tests.log
+            test "$(grep -c '^INSTRUMENTATION_STATUS_CODE: -' assistant-tests.log)" = 0
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.SpeechChoiceTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.VoiceStopTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: test=stopDiscardsAPartialAndBothQueuedAndLateResults[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: test=tappingSpeakAgainDoesNotRestartAfterFailedTeardown[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.AssistantSetupTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.DestinationReviewTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.GuideLayoutTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.GuidePageLayoutTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.GuidePanelMoveTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.MicrophonePermissionTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.VoicePillLayoutTest[[:space:]]*$' assistant-tests.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.QuickAccessTest[[:space:]]*$' assistant-tests.log
+            grep -E '^OK \([1-9][0-9]* tests?\)' assistant-tests.log
+      - uses: reactivecircus/android-emulator-runner@v2
+        if: matrix.suite == 'typed-android-8'
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          profile: pixel_2
+          disable-animations: true
+          script: |
+            adb shell settings put secure show_ime_with_hard_keyboard 1
+            adb install build/outputs/apk/typed/debug/*.apk
+            adb install build/outputs/apk/androidTest/typed/debug/*.apk
+            adb shell am instrument -w -r -e notClass dev.freedive.InteractionTimingTest,dev.freedive.SuggestionTimingTest dev.freedive.test/androidx.test.runner.AndroidJUnitRunner | tee typed-26.log
+            test "$(grep -c '^INSTRUMENTATION_STATUS_CODE: -' typed-26.log)" = 0
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.VisibleStopTest[[:space:]]*$' typed-26.log
+            grep -qE '^INSTRUMENTATION_STATUS: class=dev\.freedive\.CommandToolsTest[[:space:]]*$' typed-26.log
+            grep -E '^OK \([1-9][0-9]* tests?\)' typed-26.log
+      - uses: reactivecircus/android-emulator-runner@v2
+        if: startsWith(matrix.suite, 'control-')
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: ${{ matrix.image || 'google_apis' }}
+          profile: pixel_6
+          cores: 4
+          ram-size: 4096M
+          emulator-options: -no-window -gpu ${{ matrix.gpu || 'swiftshader' }} -no-snapshot -noaudio -no-boot-anim -skin 720x1600 -camera-back none -camera-front none
+          disable-animations: true
+          script: |
+            adb shell wm density 280
+            timeout 150 bash .github/prepare-emulator.sh
+            adb shell settings put secure show_ime_with_hard_keyboard 1
+            adb logcat -v threadtime ActivityManager:I AndroidRuntime:E TEST:W "*:S" > device.log 2>&1 < /dev/null &
+            adb install build/outputs/apk/control/debug/*.apk
+            adb install build/outputs/apk/androidTest/control/debug/*.apk
+            adb install build/outputs/apk/typed/debug/*.apk
+            adb install build/outputs/apk/androidTest/typed/debug/*.apk
+            adb shell am instrument -w -r -e notClass dev.freedive.InteractionTimingTest,dev.freedive.ControlVoiceTest,dev.freedive.FollowUpTest,dev.freedive.LiveConsentTest,dev.freedive.LiveConversationTest,dev.freedive.LiveLoopbackTest,dev.freedive.EditorInputTest,dev.freedive.AgentGestureTest,dev.freedive.AgentSessionTest,dev.freedive.AgentDeviceTest,dev.freedive.PipInkGuardTest dev.freedive.control.test/androidx.test.runner.AndroidJUnitRunner | tee control.log
+            test "$(grep -c '^INSTRUMENTATION_STATUS_CODE: -' control.log)" = 0
+            grep -q 'INSTRUMENTATION_STATUS: class=dev.freedive.PlannerTransportTest' control.log
+            grep -q 'INSTRUMENTATION_STATUS: class=dev.freedive.ModelSettingsTest' control.log
+            grep -E '^OK \([1-9][0-9]* tests?\)' control.log
+            test "$(adb shell getprop ro.boot.qemu)" = 1
+            adb shell am start -W -n dev.freedive.control/dev.freedive.ControlActivity
+            adb shell settings put secure enabled_accessibility_services dev.freedive.control/dev.freedive.ControlService
+            adb shell settings put secure accessibility_enabled 1
+            adb shell pm grant dev.freedive.control android.permission.RECORD_AUDIO
+            adb shell am instrument -w -r -e controlVoice true -e class dev.freedive.ControlVoiceTest,dev.freedive.FollowUpTest,dev.freedive.LiveConsentTest,dev.freedive.LiveConversationTest,dev.freedive.EditorInputTest,dev.freedive.AgentGestureTest,dev.freedive.AgentSessionTest,dev.freedive.PipInkGuardTest dev.freedive.control.test/androidx.test.runner.AndroidJUnitRunner | tee control-voice.log
+            test "$(grep -c '^INSTRUMENTATION_STATUS_CODE: -' control-voice.log)" = 0
+            grep -q 'INSTRUMENTATION_STATUS: test=onlyTheFinalTranscriptCanOpenClock' control-voice.log
+            grep -q 'INSTRUMENTATION_STATUS: test=stopDiscardsAnOutstandingReply' control-voice.log
+            grep -q 'INSTRUMENTATION_STATUS: test=stopRetiresThePendingCanvasCheck' control-voice.log
+            grep -E '^OK \([1-9][0-9]* tests?\)' control-voice.log
+      - name: Diagnose emulator exits
+        if: failure() && startsWith(matrix.suite, 'control-')
+        run: |
+          tail -70 device.log || true
+          sudo dmesg | grep -Ei 'qemu|oom|killed process|segfault' | tail -20 || true

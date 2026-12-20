@@ -1,0 +1,16 @@
+<resources>
+    <string name="pip_answer_title">Pip 的回答</string>
+    <string name="pip_answer_move">移动 Pip 的回答</string>
+    <string name="pip_answer_close">关闭 Pip 的回答</string>
+    <string name="pip_follow_up">继续提问…</string>
+    <string name="pip_follow_up_send">发送追问</string>
+    <string name="pip_follow_up_expired">本次对话已结束。请重新向 Pip 提问。</string>
+    <string name="pip_draft_title">邮件草稿</string>
+    <string name="pip_draft_move">移动邮件草稿</string>
+    <string name="pip_draft_close">丢弃邮件草稿</string>
+    <string name="pip_draft_copy">复制草稿</string>
+    <string name="pip_draft_copied">已复制</string>
+    <string name="pip_draft_copy_failed">复制失败，请重试。</string>
+    <string name="pip_draft_open">在邮箱中打开</string>
+    <string name="pip_draft_open_failed">无法打开邮件应用，仍可复制草稿。</string>
+</resources>

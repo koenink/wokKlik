@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+*.iml
+.gradle/
+.kotlin/
+build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+.env
+.env.*
+__pycache__/
+/AGENT_HANDOFF.md
+*.hprof
+/eval/results/

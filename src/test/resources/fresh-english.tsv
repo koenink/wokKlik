@@ -1,0 +1,89 @@
+id	family	expected	text
+fresh-en-001	direct	WIFI	Open Wi-Fi settings.
+fresh-en-002	everyday	WIFI	Can you pull up the WiFi menu for me?
+fresh-en-003	no-intent	-	Hang on, don't open Wi-Fi settings.
+fresh-en-004	unsupported	-	Connect me to the strongest Wi-Fi network.
+fresh-en-005	direct	BLUETOOTH	Show me the Bluetooth settings.
+fresh-en-006	everyday	BLUETOOTH	Take me to the Bluetooth menu, please.
+fresh-en-007	no-intent	-	The instructions say “open Bluetooth settings” but I'm just reading them out loud.
+fresh-en-008	unsupported	-	Open Bluetooth and pair my earbuds.
+fresh-en-009	direct	DISPLAY	Open display settings.
+fresh-en-010	everyday	DISPLAY	I'd like to see the screen settings on my phone.
+fresh-en-011	no-intent	-	I don't need the display settings right now.
+fresh-en-012	unsupported	-	Make the screen a little brighter.
+fresh-en-013	direct	SOUND	Go to sound settings.
+fresh-en-014	everyday	SOUND	Can you bring up the sound and vibration menu?
+fresh-en-015	no-intent	-	Please don't go into sound settings.
+fresh-en-016	unsupported	-	Turn the ringtone up but leave my media volume alone.
+fresh-en-017	direct	BATTERY	Open the battery saver settings.
+fresh-en-018	everyday	BATTERY	Take me to the power saving menu.
+fresh-en-019	no-intent	-	Never mind, I don't want to open battery saver settings.
+fresh-en-020	unsupported	-	Switch on battery saver when I hit 20 percent.
+fresh-en-021	direct	SETTINGS	Open Android settings.
+fresh-en-022	everyday	SETTINGS	Get me to the main settings page on my phone.
+fresh-en-023	no-intent	-	It says “open Settings” on the screen. That's just a tip.
+fresh-en-024	unsupported	-	Open Settings and reset my phone to factory defaults.
+fresh-en-025	direct	CAMERA	Open the camera.
+fresh-en-026	everyday	CAMERA	Could you bring up the camera app real quick?
+fresh-en-027	no-intent	-	Don't launch the camera yet.
+fresh-en-028	unsupported	-	Take a photo in five seconds.
+fresh-en-029	direct	CALCULATOR	Launch Calculator.
+fresh-en-030	everyday	CALCULATOR	Can I get the calculator up on my screen?
+fresh-en-031	no-intent	-	No need to open the calculator, I did it in my head.
+fresh-en-032	unsupported	-	Use the calculator to split 84 bucks three ways.
+fresh-en-033	direct	MAPS	Open Maps.
+fresh-en-034	everyday	MAPS	Pull up the maps app for me.
+fresh-en-035	no-intent	-	I said don't open Maps.
+fresh-en-036	unsupported	-	Find a nearby park and start walking directions.
+fresh-en-037	direct	BROWSER	Open my web browser.
+fresh-en-038	everyday	BROWSER	Bring up whatever browser I have set as the default.
+fresh-en-039	no-intent	-	“Open your browser” is what the tutorial says. I'm only quoting it.
+fresh-en-040	unsupported	-	Open the browser and clear my search history.
+fresh-en-041	direct	ALARMS	Open my alarms.
+fresh-en-042	everyday	ALARMS	Can you bring up the Clock app?
+fresh-en-043	no-intent	-	Don't pull up the alarm screen, thanks.
+fresh-en-044	unsupported	-	Set an alarm for seven tomorrow morning.
+fresh-en-045	direct	CALENDAR	Open Calendar.
+fresh-en-046	everyday	CALENDAR	Let me see my calendar, please.
+fresh-en-047	no-intent	-	I wasn't asking you to open my calendar.
+fresh-en-048	unsupported	-	Put a lunch break on my calendar every Friday at noon.
+fresh-en-049	direct	CONTACTS	Open the Contacts app.
+fresh-en-050	everyday	CONTACTS	Can you pull up my address book?
+fresh-en-051	no-intent	-	Don't go into my contacts.
+fresh-en-052	unsupported	-	Merge all the duplicate contacts on my phone.
+fresh-en-053	direct	FILES	Open Files.
+fresh-en-054	everyday	FILES	Take me to the file manager on my phone.
+fresh-en-055	no-intent	-	I don't want to open the Files app.
+fresh-en-056	unsupported	-	Go into Files and move all the PDFs to Downloads.
+fresh-en-057	direct	GALLERY	Open my photo gallery.
+fresh-en-058	everyday	GALLERY	Could you bring up the Photos app?
+fresh-en-059	no-intent	-	Leave the gallery closed for now.
+fresh-en-060	unsupported	-	Delete the blurry pictures from my gallery.
+fresh-en-061	direct	MUSIC	Open the music app.
+fresh-en-062	everyday	MUSIC	Let's bring up my music player.
+fresh-en-063	no-intent	-	I'm just reading the prompt that says “open the music app”.
+fresh-en-064	unsupported	-	Play some relaxing music for half an hour.
+fresh-en-065	direct	APPS	Open the Apps section in Android settings.
+fresh-en-066	everyday	APPS	Take me to the screen where I manage installed apps.
+fresh-en-067	no-intent	-	Don't open the app management settings.
+fresh-en-068	unsupported	-	Go to app settings and uninstall the games I never use.
+fresh-en-069	direct	NETWORK	Open network settings.
+fresh-en-070	everyday	NETWORK	Can you get me to the Network and Internet page in Settings?
+fresh-en-071	no-intent	-	No, I don't need you to bring up network settings.
+fresh-en-072	unsupported	-	Reset all my network settings.
+fresh-en-073	direct	STORAGE	Open storage settings.
+fresh-en-074	everyday	STORAGE	Show me the phone's storage page in Settings.
+fresh-en-075	no-intent	-	I'd rather you didn't open storage settings.
+fresh-en-076	unsupported	-	Free up a couple of gigs of storage by clearing app caches.
+fresh-en-077	direct	LANGUAGE	Open the system language settings.
+fresh-en-078	everyday	LANGUAGE	Take me to the menu for my phone's languages.
+fresh-en-079	no-intent	-	The help page says “open language settings” but please don't.
+fresh-en-080	unsupported	-	Change the system language to French.
+fresh-en-081	direct	DATE_TIME	Open date and time settings.
+fresh-en-082	everyday	DATE_TIME	Can you pull up the date and time menu on my phone?
+fresh-en-083	no-intent	-	Don't take me to the date and time settings.
+fresh-en-084	unsupported	-	Go into date and time settings and switch to a 24-hour clock.
+fresh-en-085	direct	ACCESSIBILITY	Open accessibility settings.
+fresh-en-086	everyday	ACCESSIBILITY	I'd like to see the accessibility menu in Android settings.
+fresh-en-087	no-intent	-	Skip opening the accessibility settings for now.
+fresh-en-088	unsupported	-	Turn on screen magnification in accessibility settings.

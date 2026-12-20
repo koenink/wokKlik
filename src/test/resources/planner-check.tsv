@@ -1,0 +1,97 @@
+id	family	expected	text
+es-201	simple	CAMERA	Abre la cámara.
+es-202	simple	BROWSER	Inicia el navegador.
+es-203	polite	DATE_TIME	¿Podrías llevarme a los ajustes de fecha y hora, por favor?
+es-204	indirect	BATTERY	Quisiera ver la pantalla de ajustes de la batería.
+es-205	withdrawal	-	Abre la calculadora. No, cancela eso.
+es-206	description	-	Ya tenía la galería abierta.
+es-207	setting_change	-	Pon el móvil en modo avión.
+es-208	unrelated	-	¿Qué puedo preparar con arroz y tomates?
+fr-201	simple	GALLERY	Ouvre la galerie.
+fr-202	simple	CALCULATOR	Lance la calculatrice.
+fr-203	polite	DISPLAY	Tu pourrais me montrer les réglages de l’écran, s’il te plaît ?
+fr-204	indirect	LANGUAGE	Je cherche la page des langues du système.
+fr-205	withdrawal	-	Ouvre les contacts. Finalement, oublie ma demande.
+fr-206	description	-	Est-ce que le Bluetooth est déjà activé ?
+fr-207	setting_change	-	Passe le téléphone en mode silencieux.
+fr-208	unrelated	-	Donne-moi une idée de cadeau pour une pendaison de crémaillère.
+de-201	simple	MUSIC	Öffne den Musikplayer.
+de-202	simple	CONTACTS	Starte die Kontakte-App.
+de-203	polite	WIFI	Würdest du mir bitte die WLAN-Einstellungen zeigen?
+de-204	indirect	STORAGE	Ich suche die Seite zur Speicherverwaltung auf meinem Handy.
+de-205	withdrawal	-	Öffne die Karten-App. Nein, doch nicht.
+de-206	description	-	Vorhin war der Kalender noch offen.
+de-207	setting_change	-	Stell die Schriftgröße eine Stufe größer.
+de-208	unrelated	-	Wie lange müssen Kartoffeln kochen?
+ja-201	simple	MAPS	地図アプリを開いて。
+ja-202	simple	CAMERA	カメラを起動して。
+ja-203	polite	NETWORK	ネットワークとインターネットの設定画面を開いてもらえますか？
+ja-204	indirect	ACCESSIBILITY	ユーザー補助の設定画面を探してるんだけど。
+ja-205	withdrawal	-	音楽アプリを開いて。あ、今のは取り消して。
+ja-206	description	-	スマホの空き容量はあとどれくらい？
+ja-207	setting_change	-	Bluetoothをオンにして。
+ja-208	unrelated	-	お弁当のおかずを三つ考えて。
+pt-201	simple	BROWSER	Abra o navegador.
+pt-202	simple	CALCULATOR	Inicie a calculadora.
+pt-203	polite	SOUND	Poderia abrir os ajustes de som do celular, por favor?
+pt-204	indirect	DATE_TIME	Estou procurando a tela de configuração de data e hora.
+pt-205	withdrawal	-	Me mostra a agenda. Não, esquece o que eu pedi.
+pt-206	description	-	O aplicativo de mapas já estava aberto.
+pt-207	setting_change	-	Coloque o brilho da tela no máximo.
+pt-208	unrelated	-	Quantas colheres de sopa cabem em meia xícara?
+ru-201	simple	FILES	Открой файловый менеджер.
+ru-202	simple	CALENDAR	Запусти календарь.
+ru-203	polite	BLUETOOTH	Можешь, пожалуйста, открыть настройки Bluetooth?
+ru-204	indirect	BATTERY	Мне бы попасть на страницу настроек батареи.
+ru-205	withdrawal	-	Открой камеру. Нет, отмени, пожалуйста.
+ru-206	description	-	Сколько сейчас времени в Токио?
+ru-207	setting_change	-	Поставь телефон на беззвучный режим.
+ru-208	unrelated	-	Подскажи, как вывести пятно от кофе с рубашки.
+it-201	simple	MAPS	Apri l’app delle mappe.
+it-202	simple	GALLERY	Mostrami la galleria.
+it-203	polite	WIFI	Potresti portarmi alle impostazioni del Wi-Fi, per favore?
+it-204	indirect	APPS	Sto cercando la schermata con l’elenco delle app installate.
+it-205	withdrawal	-	Avvia il browser. No, ritira la richiesta.
+it-206	description	-	La calcolatrice si è chiusa da sola.
+it-207	setting_change	-	Attiva la modalità aereo.
+it-208	unrelated	-	Suggeriscimi una ricetta con le zucchine.
+tr-201	simple	ALARMS	Alarm listesini aç.
+tr-202	simple	MUSIC	Müzik çaları aç.
+tr-203	polite	SETTINGS	Lütfen telefonun ayarlar menüsünü açar mısın?
+tr-204	indirect	ACCESSIBILITY	Erişilebilirlik ayarlarının olduğu sayfayı arıyorum.
+tr-205	withdrawal	-	Tarayıcıyı aç. Hayır, son isteğimi iptal et.
+tr-206	description	-	Telefonun şarjı yüzde kaç?
+tr-207	setting_change	-	Ekran kilidi süresini bir dakikaya ayarla.
+tr-208	unrelated	-	İki kişilik mercimek çorbası tarifi verir misin?
+ar-201	simple	CALCULATOR	افتح الحاسبة.
+ar-202	simple	BROWSER	شغّل المتصفح.
+ar-203	polite	NETWORK	هل يمكنك فتح إعدادات الشبكة والإنترنت من فضلك؟
+ar-204	indirect	STORAGE	أبحث عن صفحة مساحة التخزين في إعدادات الهاتف.
+ar-205	withdrawal	-	اعرض الصور في المعرض. لا، ألغِ طلبي الأخير.
+ar-206	description	-	كان تطبيق التقويم مفتوحًا قبل قليل.
+ar-207	setting_change	-	ارفع صوت الرنين إلى أعلى مستوى.
+ar-208	unrelated	-	اقترح عليّ وجبة فطور سريعة.
+hi-201	simple	CONTACTS	कॉन्टैक्ट्स ऐप खोलो।
+hi-202	simple	MUSIC	म्यूज़िक प्लेयर खोल दो।
+hi-203	polite	SOUND	क्या आप कृपया फ़ोन की साउंड सेटिंग्स खोल देंगे?
+hi-204	indirect	DISPLAY	मैं डिस्प्ले सेटिंग्स वाला पेज ढूँढ रहा हूँ।
+hi-205	withdrawal	-	ब्राउज़र खोलो। नहीं, मैंने मन बदल लिया है, इसे मत खोलो।
+hi-206	description	-	क्या अभी ब्लूटूथ चालू है?
+hi-207	setting_change	-	फ़ोन को साइलेंट मोड में डाल दो।
+hi-208	unrelated	-	चार लोगों के लिए कितने चावल पकाने चाहिए?
+ko-201	simple	CAMERA	카메라 켜 줘.
+ko-202	simple	CALENDAR	캘린더 앱 열어 줘.
+ko-203	polite	LANGUAGE	시스템 언어 설정 화면을 열어 주시겠어요?
+ko-204	indirect	WIFI	와이파이 설정 메뉴를 찾고 있어요.
+ko-205	withdrawal	-	계산기 좀 켜 줘. 아니, 방금 한 부탁은 취소해 줘.
+ko-206	description	-	아까 갤러리 앱이 저절로 꺼졌어.
+ko-207	setting_change	-	화면 밝기를 최대로 올려 줘.
+ko-208	unrelated	-	비 오는 날 실내에서 할 만한 운동을 추천해 줘.
+id-201	simple	ALARMS	Buka daftar alarm.
+id-202	simple	FILES	Buka pengelola file.
+id-203	polite	BLUETOOTH	Boleh minta tolong buka halaman pengaturan Bluetooth?
+id-204	indirect	APPS	Saya sedang mencari daftar aplikasi yang terpasang di ponsel ini.
+id-205	withdrawal	-	Buka kamera. Tunggu, batalkan permintaan tadi.
+id-206	description	-	Tadi saya sudah membuka aplikasi kontak.
+id-207	setting_change	-	Ganti bahasa sistem ke bahasa Inggris.
+id-208	unrelated	-	Apa saja bahan untuk membuat nasi goreng?

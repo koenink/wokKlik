@@ -1,0 +1,16 @@
+<resources>
+    <item type="id" name="phrase_text" />
+    <item type="id" name="phrase_destination" />
+    <item type="id" name="phrase_remove" />
+    <string name="phrases">My phrases</string>
+    <string name="phrase_hint">Your phrase in any language</string>
+    <string name="phrase_destination">Choose a destination</string>
+    <string name="phrase_help">Save a phrase on this device. Type it exactly or say it on the home screen. Review the destination before opening. Avoid private details.</string>
+    <string name="phrase_save">Save</string>
+    <string name="phrase_saved">Saved. Use the same spelling and punctuation.</string>
+    <string name="phrase_invalid">Try a new phrase of up to 96 characters. Use words and spaces. Built-in commands and saved phrases are reserved.</string>
+    <string name="phrase_detail" translatable="false">%1$s\n%2$s</string>
+    <string name="phrase_inactive">Unavailable</string>
+    <string name="phrase_remove">Remove</string>
+    <string name="phrase_forget">Remove “%1$s”</string>
+</resources>

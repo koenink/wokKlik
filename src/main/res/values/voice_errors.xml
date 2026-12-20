@@ -1,0 +1,13 @@
+<resources>
+    <string name="voice_error_microphone">Microphone access is off. Type a command instead.</string>
+    <string name="voice_error_timeout">Voice input timed out. Try again or type.</string>
+    <string name="voice_error_engine">On-device voice is unavailable. Type a command instead.</string>
+    <string name="voice_error_open">Could not open on-device voice. Type a command instead.</string>
+    <string name="voice_error_start">Could not start voice input. Type a command instead.</string>
+    <string name="voice_error_empty">No speech detected. Try again.</string>
+    <string name="voice_error_language_unavailable">Speech is unavailable for this language. Choose another or type.</string>
+    <string name="voice_error_language_unsupported">This language is unsupported. Choose another or type.</string>
+    <string name="voice_error_recognition">On-device recognition failed. Try typing instead.</string>
+    <string name="voice_error_language_pending">This speech pack is not ready yet. Try later or type.</string>
+    <string name="voice_error_language_download">Install this language pack in your phone’s voice settings, or type.</string>
+</resources>

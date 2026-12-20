@@ -1,0 +1,10 @@
+<resources>
+    <string name="device_battery">Battery level is %1$d%%.</string>
+    <string name="device_charging">The battery is charging.</string>
+    <string name="device_charged">The battery is fully charged.</string>
+    <string name="device_not_charging">The battery is not charging.</string>
+    <string name="device_storage">%1$s available on internal storage.</string>
+    <string name="device_uptime">%1$s since the last restart.</string>
+    <string name="device_android">Android %1$s</string>
+    <string name="device_unavailable">This information is unavailable.</string>
+</resources>

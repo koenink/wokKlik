@@ -1,0 +1,16 @@
+<resources>
+    <string name="call_title">Pip · Live screen and mic</string>
+    <string name="call_connecting">Connecting to GPT-Live…</string>
+    <string name="call_prompt">I’m listening</string>
+    <string name="call_active">Sharing with OpenAI</string>
+    <string name="call_expired">Live session ended after 10 minutes.</string>
+    <string name="call_unavailable">Couldn’t start GPT-Live. Check your connection, screen sharing and device video support.</string>
+    <string name="call_lost">Live session disconnected. Screen and mic sharing stopped.</string>
+    <string name="call_access">This API key can’t use GPT-Live 1.2. Check your OpenAI project access.</string>
+    <string name="call_repeat">I couldn’t match that to a complete request. Please say it again.</string>
+    <string name="call_busy">An earlier request is still in progress.</string>
+    <string name="call_moved">The screen changed before I could start. Please ask again on the new screen.</string>
+    <string name="call_interrupted">Stopped the previous action.</string>
+    <string name="call_handoff">Sharing stopped. Continue in Pip.</string>
+    <string name="call_ended">Screen and mic sharing stopped.</string>
+</resources>

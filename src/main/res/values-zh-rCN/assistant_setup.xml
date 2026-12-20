@@ -1,0 +1,17 @@
+<resources>
+    <string name="setup_title">助理设置</string>
+    <string name="setup_gesture">手势唤起 Freedive</string>
+    <string name="setup_assigned">已设置</string>
+    <string name="setup_unassigned">未设置</string>
+    <string name="setup_unknown">未知</string>
+    <string name="setup_speech">本机语音识别引擎</string>
+    <string name="setup_detected">已检测到</string>
+    <string name="setup_missing">未检测到</string>
+    <string name="setup_mic">麦克风权限</string>
+    <string name="setup_granted">已允许</string>
+    <string name="setup_denied">未允许</string>
+    <string name="setup_type">无需设置。输入“打开 Reef”，然后点按“预览”。</string>
+    <string name="setup_voice_try">想试试语音？点按“说话”，再说“打开珊瑚礁”。</string>
+    <string name="setup_voice_permission">想用语音时，点按“说话”。如果允许使用麦克风，再点按一次“说话”。</string>
+    <string name="setup_voice_review">长按应用图标，依次点按“应用信息”›“权限”›“麦克风”。</string>
+</resources>

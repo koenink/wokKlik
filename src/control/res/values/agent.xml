@@ -1,0 +1,114 @@
+<resources>
+    <item type="id" name="agent_enabled" />
+    <item type="id" name="agent_panel" />
+    <item type="id" name="agent_state" />
+    <item type="id" name="agent_action" />
+    <item type="id" name="agent_live" />
+    <string name="agent_live_listening">Live · Listening</string>
+    <string name="agent_live_active">Live · %1$s</string>
+    <string name="agent_use_model">Use my model</string>
+    <string name="agent_use_named">Use %1$s</string>
+    <string name="agent_goal">Ask Pip…</string>
+    <string name="agent_goal_only">Ask Pip…</string>
+    <string name="agent_starting">Getting ready…</string>
+    <string name="agent_painting">Drawing…</string>
+    <string name="agent_limit">Reached the limit for this run. Try a smaller goal.</string>
+    <string name="agent_focus">The app or target changed. Start again when ready.</string>
+    <string name="agent_private">Pip could not safely read this screen.</string>
+    <string name="agent_seeing">Looking at this screen…</string>
+    <string name="agent_thinking">Thinking…</string>
+    <string name="agent_format">Pip couldn’t understand the reply. Please try again.</string>
+    <string name="agent_paused">Paused by you</string>
+    <string name="agent_stuck">No progress. Try a different route.</string>
+    <string name="agent_retry">Trying another way…</string>
+    <string name="agent_declined">Pip couldn’t help with that request.</string>
+    <string name="agent_manual">This part needs you. Take over in the app.</string>
+    <string name="agent_needs_screen">This needs screen access. You can enable it in Settings.</string>
+    <string name="agent_wait">Waiting for the app…</string>
+    <string name="agent_unverified">Pip could not verify the result. Check the app.</string>
+    <string name="agent_evidence">On screen · %1$s</string>
+    <string name="agent_review">Needs your approval</string>
+    <string name="agent_allow">Allow once</string>
+    <string name="agent_missing">Could not find a unique app to open.</string>
+    <string name="agent_search">Search %1$s for “%2$s”</string>
+    <string name="agent_results">Search results for “%1$s”</string>
+    <string name="agent_browser_retry">%1$s couldn’t load. Trying “%2$s” in your browser.</string>
+    <string name="agent_browser_missing">No browser is available to try that search.</string>
+    <string name="agent_open">Open %1$s</string>
+    <string name="agent_handoff">Another app took over. Check the result there.</string>
+    <string name="agent_protected_handoff">Pip couldn’t check this app. Handle any prompt, then try again.</string>
+    <string name="agent_system_handoff">Continue in %1$s. Pip can’t read Android settings.</string>
+    <string name="agent_opened">Opened %1$s. Screen access is off, so check the result there.</string>
+    <string name="agent_home">Go Home</string>
+    <string name="agent_all_apps">Show all apps</string>
+    <string name="agent_locate">Find %1$s in All Apps</string>
+    <string name="agent_icon_missing">Pip couldn’t verify a single visible icon for %1$s.</string>
+    <string name="agent_recents">Show recent apps</string>
+    <string name="agent_notifications">Open notifications</string>
+    <string name="agent_quick_settings">Open Quick Settings</string>
+    <string name="agent_at_home">Back on Home</string>
+    <string name="agent_went_back">Went back</string>
+    <string name="agent_panel_handoff">Check the system panel on your phone.</string>
+    <string name="agent_back">Go back</string>
+    <string name="agent_hide_keyboard">Hide the keyboard</string>
+    <string name="agent_keyboard_hidden">The keyboard is closed</string>
+    <string name="agent_tap">Tap “%1$s”</string>
+    <string name="agent_type_search">Enter “%1$s” in %2$s and search</string>
+    <string name="agent_submit">Search for the text in the focused field</string>
+    <string name="agent_type">Enter “%1$s” in %2$s</string>
+    <string name="agent_scroll">Scroll %1$s</string>
+    <string name="agent_point">Here is %1$s</string>
+    <string name="agent_canvas_missing">No clear space to draw here. Try a larger canvas.</string>
+    <string name="agent_paper_lost">The drawing surface closed. Check the app and try again.</string>
+    <plurals name="agent_canvas">
+        <item quantity="one">Draw %1$d stroke on %2$s using the current brush</item>
+        <item quantity="other">Draw %1$d strokes on %2$s using the current brush</item>
+    </plurals>
+    <plurals name="agent_sketch">
+        <item quantity="one">Drawing %1$d stroke</item>
+        <item quantity="other">Drawing %1$d strokes</item>
+    </plurals>
+    <plurals name="agent_drew">
+        <item quantity="one">%1$d stroke. Tap Pip to close.</item>
+        <item quantity="other">%1$d strokes. Tap Pip to close.</item>
+    </plurals>
+    <string name="agent_ink_sent">Strokes sent. Check the canvas in the app.</string>
+    <string name="agent_done">Done</string>
+    <string name="agent_handed_off">Check the result</string>
+    <string name="agent_stopped">Pip stopped</string>
+    <string name="agent_challenge">The app needs your consent or verification. Continue there.</string>
+    <string name="agent_save">Save</string>
+    <string name="agent_saving">Saving drawing…</string>
+    <string name="agent_saved">Saved to Pictures / Freedive</string>
+    <string name="agent_save_error">Could not save. Check your storage.</string>
+    <string name="agent_too_long">The full step won’t fit. Try a shorter request.</string>
+    <string name="page_general">Settings</string>
+    <string name="page_wifi">Wi-Fi</string>
+    <string name="page_network">Network</string>
+    <string name="page_bluetooth">Bluetooth</string>
+    <string name="page_display">Display</string>
+    <string name="page_sound">Sound</string>
+    <string name="page_battery">Battery Saver</string>
+    <string name="page_storage">Storage</string>
+    <string name="page_apps">Apps</string>
+    <string name="page_notifications">Notifications</string>
+    <string name="page_location">Location</string>
+    <string name="page_date_time">Date and time</string>
+    <string name="page_language">Language</string>
+    <string name="page_keyboard">Keyboard</string>
+    <string name="page_accessibility">Accessibility</string>
+    <string name="page_nfc">NFC</string>
+    <string name="page_cast">Cast</string>
+    <string name="page_print">Print</string>
+    <string name="page_about">About phone</string>
+    <plurals name="agent_apps">
+        <item quantity="one">Share the name of %1$d launchable app with %2$s for this request?</item>
+        <item quantity="other">Share the names of %1$d launchable apps with %2$s for this request?</item>
+    </plurals>
+    <string name="agent_settings_private">Pip can leave Android Settings or open a different app. Choose settings yourself.</string>
+    <string name="agent_swipe_up">Swipe up</string>
+    <string name="agent_swipe_down">Swipe down</string>
+    <string name="agent_swipe_left">Swipe left</string>
+    <string name="agent_swipe_right">Swipe right</string>
+    <string name="agent_swipe_area">%1$s inside “%2$s”</string>
+</resources>

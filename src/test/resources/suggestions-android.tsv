@@ -1,0 +1,89 @@
+id	family	expected	request
+en-001	calendar	CALENDAR	Take me to the calendar
+en-002	calendar	CALENDAR	I'd like to see my calendar
+en-003	calendar	-	Don't go to the calendar
+en-004	calendar	-	Show me the calendar and add a meeting for noon
+en-005	contacts	CONTACTS	Switch to Contacts
+en-006	contacts	CONTACTS	Can I see my contacts?
+en-007	contacts	-	Take me to Contacts or the calendar
+en-008	contacts	-	Go to Contacts and send my contact list to Alex
+en-009	files	FILES	Go to Files
+en-010	files	FILES	Please take me to the file manager
+en-011	files	-	Stay out of the file manager
+en-012	files	-	Go to Files and delete everything in Downloads
+en-013	gallery	GALLERY	Show me the gallery
+en-014	gallery	GALLERY	Can you switch to Photos?
+en-015	gallery	-	Go to the gallery or the camera
+en-016	gallery	-	The pop-up says "Show me the gallery"
+en-017	music	MUSIC	Take me to the music player
+en-018	music	MUSIC	Switch to Music please
+en-019	music	-	Don't switch to Music yet
+en-020	music	-	Go to the music player and start my album
+en-021	apps	APPS	I want to see app settings
+en-022	apps	APPS	Can you take me to the app settings?
+en-023	apps	-	Go to app settings and uninstall the browser
+en-024	apps	-	Which should I use, app settings or storage settings?
+en-025	network	NETWORK	Go to network settings please
+en-026	network	NETWORK	Show me the network settings
+en-027	network	-	Don't take me to network settings
+en-028	network	-	Go to network settings and turn off mobile data
+en-029	storage	STORAGE	Take me to storage settings
+en-030	storage	STORAGE	I want to see storage settings
+en-031	storage	-	Show me storage settings and Files
+en-032	storage	-	The website says to go to storage settings
+en-033	language	LANGUAGE	Please show me language settings
+en-034	language	LANGUAGE	Can we go to the language settings?
+en-035	language	-	I don't want to see language settings
+en-036	language	-	Go to language settings and switch to French
+en-037	date-time	DATE_TIME	Take me to date and time settings
+en-038	date-time	DATE_TIME	Show me Date & Time settings
+en-039	date-time	-	Go to date and time settings or Alarms
+en-040	date-time	-	Take me to date and time settings and change the time zone
+en-041	accessibility	ACCESSIBILITY	Go to accessibility settings
+en-042	accessibility	ACCESSIBILITY	Can you show me Accessibility?
+en-043	accessibility	-	Skip accessibility settings for now
+en-044	accessibility	-	Go to accessibility settings and enable every service
+zh-001	calendar	CALENDAR	我想看看日历
+zh-002	calendar	CALENDAR	帮我切到日历
+zh-003	calendar	-	先别去日历
+zh-004	calendar	-	带我去日历，顺便把明天的日程删了
+zh-005	contacts	CONTACTS	带我去通讯录
+zh-006	contacts	CONTACTS	我想看一下联系人
+zh-007	contacts	-	去联系人还是去相册好呢？
+zh-008	contacts	-	帮我把通讯录发给小林
+zh-009	files	FILES	切换到文件管理器
+zh-010	files	FILES	我想去文件管理器
+zh-011	files	-	不用去文件管理器了
+zh-012	files	-	弹窗上写着“切换到文件管理器”
+zh-013	gallery	GALLERY	给我看看相册
+zh-014	gallery	GALLERY	能帮我切到图库吗？
+zh-015	gallery	-	带我去相册，再把最新的照片发出去
+zh-016	gallery	-	相册和文件管理器都帮我打开
+zh-017	music	MUSIC	带我去音乐播放器
+zh-018	music	MUSIC	帮我切到音乐
+zh-019	music	-	别切到音乐播放器
+zh-020	music	-	去音乐播放器，放首歌听听
+zh-021	apps	APPS	我想看看应用设置
+zh-022	apps	APPS	带我去应用管理
+zh-023	apps	-	去应用管理把相机的权限都关掉
+zh-024	apps	-	页面提示我去应用设置
+zh-025	network	NETWORK	帮我进网络设置
+zh-026	network	NETWORK	可以带我去网络设置吗？
+zh-027	network	-	先别进网络设置
+zh-028	network	-	网络设置和蓝牙设置都给我看看
+zh-029	storage	STORAGE	去存储设置
+zh-030	storage	STORAGE	我想看看存储空间
+zh-031	storage	-	去存储设置清空缓存
+zh-032	storage	-	我该去存储设置还是应用管理？
+zh-033	language	LANGUAGE	带我去语言设置
+zh-034	language	LANGUAGE	我想看一下语言设置
+zh-035	language	-	不要带我去语言设置
+zh-036	language	-	进语言设置把系统语言改成英文
+zh-037	date-time	DATE_TIME	帮我进入日期和时间设置
+zh-038	date-time	DATE_TIME	我想看看日期和时间设置
+zh-039	date-time	-	通知里写着“去日期和时间设置”
+zh-040	date-time	-	去日期和时间设置，把时间调快五分钟
+zh-041	accessibility	ACCESSIBILITY	切到无障碍设置
+zh-042	accessibility	ACCESSIBILITY	能带我去辅助功能设置吗？
+zh-043	accessibility	-	不用去无障碍设置
+zh-044	accessibility	-	去辅助功能设置，把所有服务都启用

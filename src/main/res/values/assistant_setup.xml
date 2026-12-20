@@ -1,0 +1,21 @@
+<resources>
+    <item type="id" name="setup_gesture" />
+    <item type="id" name="setup_speech" />
+    <item type="id" name="setup_mic" />
+    <item type="id" name="setup_voice_tip" />
+    <string name="setup_title">Assistant setup</string>
+    <string name="setup_gesture">Gesture for Freedive</string>
+    <string name="setup_assigned">Assigned</string>
+    <string name="setup_unassigned">Unassigned</string>
+    <string name="setup_unknown">Unknown</string>
+    <string name="setup_speech">On-device speech engine</string>
+    <string name="setup_detected">Detected</string>
+    <string name="setup_missing">Not detected</string>
+    <string name="setup_mic">Microphone permission</string>
+    <string name="setup_granted">Granted</string>
+    <string name="setup_denied">Not granted</string>
+    <string name="setup_type">Type “Open Reef” and tap Preview. No setup needed.</string>
+    <string name="setup_voice_try">To try voice, tap Speak and say “Open Reef”.</string>
+    <string name="setup_voice_permission">For voice, tap Speak. If you allow microphone access, tap Speak again.</string>
+    <string name="setup_voice_review">Long-press the app icon and tap App info › Permissions › Microphone.</string>
+</resources>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="screen_title">Screen commands</string>
+    <string name="screen_run">Run</string>
+    <string name="screen_allow">Confirm step</string>
+    <string name="screen_checking">Checking the active app…</string>
+    <string name="screen_unavailable">No readable app here. Open another app and try again.</string>
+    <string name="screen_changed">The screen changed. Stopped before the next action. Tap Pip to try again.</string>
+    <string name="screen_hint">Ask Pip…</string>
+    <string name="screen_launch_only">Try “Search for red pandas” or “Open Clock”. Screen labels are unavailable here.</string>
+    <string name="screen_local_only">On-device answers only. Try “18 × 4” or “Battery level”.</string>
+    <string name="screen_header">%1$s · Labels %2$d</string>
+    <string name="screen_help">Say or type a command. Search, scrolling and navigation can run immediately. Other changes pause for review.</string>
+    <string name="screen_no_match">Try “Search for red pandas”, “Open Clock” or “Scroll down”.</string>
+    <string name="screen_missing">No unique available target. Check the label, visibility and whether the field is empty.</string>
+    <string name="screen_manual">Complete this sensitive step yourself. The plan stopped.</string>
+    <string name="screen_not_accepted">Android declined this step or the target changed. Stopped.</string>
+    <string name="screen_unverified">Android accepted the action. No visible change could be verified, so the plan stopped.</string>
+    <string name="screen_handoff">Android took over. Check the result in the other app.</string>
+    <string name="screen_finished">%1$d of %2$d · Screen changed. Check the result below.</string>
+    <string name="screen_verified">%1$d of %2$d · The field now contains the requested text.</string>
+    <string name="screen_progress">%1$d of %2$d · %3$s</string>
+    <string name="screen_approval">Review in %1$s\n%2$s</string>
+    <string name="screen_suggested">Model suggestion · %1$s</string>
+    <string name="screen_remaining">Next · %1$s</string>
+    <string name="screen_target">%1$s · %2$s</string>
+    <string name="screen_model_intro">%1$s\nAsk model shares your goal. Labels are included only if selected.\n%2$s</string>
+    <string name="screen_include">Include these visible labels once</string>
+    <string name="screen_hide">Hide</string>
+    <string name="screen_labels">Labels</string>
+    <string name="screen_hide_labels">Hide labels</string>
+    <string name="screen_quick">Quick navigation</string>
+    <string name="screen_read">Inspect screen</string>
+    <string name="screen_empty">No shareable labels on this screen.</string>
+    <string name="screen_names">Visible labels · %1$s</string>
+    <string name="screen_no_labels">No readable labels on this screen.</string>
+    <string name="screen_number_help">Try “Point to #1” or “Tap number 1”. Numbered taps always pause for review.</string>
+    <string name="screen_inspect_first">Numbers work only locally. Open Labels, choose a number and tap Run.</string>
+    <string name="screen_entry">#%1$s %2$s · %3$s</string>
+    <string name="screen_role_field">Field</string>
+    <string name="screen_role_toggle">Toggle</string>
+    <string name="screen_role_button">Button</string>
+    <string name="screen_role_hold">Long press</string>
+    <string name="screen_role_scroll">Scroll area</string>
+    <string name="screen_role_text">Text</string>
+    <string name="screen_marked">Marked “%1$s”. Close to return to the app.</string>
+    <string name="step_tap">Tap “%1$s”</string>
+    <string name="step_hold">Long press “%1$s”</string>
+    <string name="step_xy">Tap at %1$d, %2$d</string>
+    <string name="step_type">Type “%1$s” into “%2$s”</string>
+    <string name="step_point">Point to “%1$s”</string>
+    <string name="step_wait">Wait for “%1$s”</string>
+    <string name="screen_found">Found “%1$s”.</string>
+    <string name="screen_wait_timeout">Did not see “%1$s” within 5 seconds.</string>
+    <string name="step_open">Open %1$s</string>
+    <string name="step_back">Go back</string>
+    <string name="step_home">Go home</string>
+    <string name="step_recents">Show recent apps</string>
+    <string name="step_up">Scroll up</string>
+    <string name="step_down">Scroll down</string>
+    <string name="step_left">Scroll left</string>
+    <string name="step_right">Scroll right</string>
+    <item type="id" name="screen_panel" />
+    <item type="id" name="screen_text" />
+    <item type="id" name="screen_info" />
+    <item type="id" name="screen_progress" />
+    <item type="id" name="screen_approve" />
+    <item type="id" name="screen_cancel" />
+    <item type="id" name="screen_model" />
+    <item type="id" name="screen_share" />
+    <item type="id" name="screen_inspect" />
+    <item type="id" name="screen_readout" />
+    <item type="id" name="screen_hide" />
+    <item type="id" name="screen_quick" />
+</resources>

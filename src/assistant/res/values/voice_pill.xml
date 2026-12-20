@@ -1,0 +1,18 @@
+<resources>
+    <string name="pill_ask">Ask Freedive</string>
+    <string name="pill_starting">Starting voice…</string>
+    <string name="pill_talk">Talk or type</string>
+    <string name="pill_listening">Listening</string>
+    <string name="pill_finishing">Finishing…</string>
+    <string name="pill_type">Switch to typing</string>
+    <string name="pill_stop">Stop listening</string>
+    <string name="pill_options">More options</string>
+    <item type="id" name="pill_message" />
+    <item type="id" name="pill_logo" />
+    <item type="id" name="pill_stop" />
+    <item type="id" name="pill_options" />
+    <item type="id" name="pill_meter" />
+    <item type="id" name="screen_submit" />
+    <item type="id" name="screen_voice" />
+    <item type="id" name="screen_options" />
+</resources>

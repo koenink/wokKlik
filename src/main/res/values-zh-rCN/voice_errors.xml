@@ -1,0 +1,13 @@
+<resources>
+    <string name="voice_error_microphone">无法使用麦克风。请直接输入指令。</string>
+    <string name="voice_error_timeout">语音输入超时。请重试或直接输入。</string>
+    <string name="voice_error_engine">本机语音识别不可用。请直接输入指令。</string>
+    <string name="voice_error_open">无法启用本机语音识别。请直接输入指令。</string>
+    <string name="voice_error_start">语音输入启动失败。请直接输入指令。</string>
+    <string name="voice_error_empty">未检测到语音。请重试。</string>
+    <string name="voice_error_language_unavailable">暂时无法识别此语言。请切换语言或直接输入。</string>
+    <string name="voice_error_language_unsupported">此设备不支持识别该语言。请切换语言或直接输入。</string>
+    <string name="voice_error_recognition">本机语音识别失败。请直接输入指令。</string>
+    <string name="voice_error_language_pending">此语音包尚未就绪。请稍后重试或直接输入。</string>
+    <string name="voice_error_language_download">请在手机语音设置中安装此语言包，或直接输入。</string>
+</resources>

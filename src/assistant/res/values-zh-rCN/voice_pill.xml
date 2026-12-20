@@ -1,0 +1,10 @@
+<resources>
+    <string name="pill_ask">询问 Freedive</string>
+    <string name="pill_starting">正在启动语音…</string>
+    <string name="pill_talk">说出或输入指令</string>
+    <string name="pill_listening">正在听</string>
+    <string name="pill_finishing">正在识别…</string>
+    <string name="pill_type">切换到键盘输入</string>
+    <string name="pill_stop">停止聆听</string>
+    <string name="pill_options">更多选项</string>
+</resources>

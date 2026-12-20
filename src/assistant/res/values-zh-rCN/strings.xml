@@ -1,0 +1,19 @@
+<resources>
+    <string name="edit">编辑</string>
+    <string name="app_name">Freedive 助手</string>
+    <string name="initial_hint">输入或说出“十八乘以四”或“打开相机”。</string>
+    <string name="guide_ready">Freedive · 已就绪</string>
+    <string name="guide_intro">Freedive · 试试“圈出应用”或“画一道波浪”。</string>
+    <string name="guide_empty">读不到屏幕文字。请检查屏幕内容共享设置，或换个应用。</string>
+    <string name="guide_context_off">屏幕内容共享已关闭。仍可计算或换算单位。</string>
+    <string name="guide_local_hint">十八乘以四</string>
+    <string name="voice_disabled">请先在 Freedive 中启用语音，或直接输入。</string>
+    <string name="guide_help">试试“搜索在哪里？”、“5英里转公里”、“打开相机”或“倒计时5分钟”。</string>
+    <string name="guide_missing">当前画面中没有完全匹配的文字。</string>
+    <string name="guide_duplicate">有多个匹配项，无法确定目标。</string>
+    <string name="guide_found">已标出匹配的文字。点“停止”返回应用。</string>
+    <string name="guide_only">在此应用中只能标出位置，无法执行操作。</string>
+    <string name="guide_clipped">请滚动到能看清整条文字的位置，再次唤起助理。</string>
+    <string name="guide_no_space">没有足够的绘图空间。请换用更大的窗口。</string>
+    <string name="find">查找</string>
+</resources>

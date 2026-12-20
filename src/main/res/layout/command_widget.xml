@@ -1,0 +1,74 @@
+<!-- Scale 48dp launcher icons independently of the text to fit small cells. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="UseCompoundDrawables"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_surface"
+    android:padding="5dp">
+
+    <LinearLayout style="@style/CommandWidgetRow">
+        <LinearLayout
+            android:id="@+id/widget_compose"
+            style="@style/CommandWidgetControl"
+            android:background="@drawable/widget_primary"
+            android:contentDescription="@string/quick_description">
+            <ImageView
+                style="@style/CommandWidgetIcon"
+                android:contentDescription="@null"
+                android:src="@drawable/quick_tile"
+                android:padding="3dp"
+                android:tint="@color/pip_night"
+                tools:ignore="UseAppTint" />
+            <TextView
+                style="@style/CommandWidgetLabel"
+                android:text="@string/widget_compose"
+                android:textColor="@color/pip_night" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/widget_timer"
+            style="@style/CommandWidgetControl"
+            android:layout_marginStart="4dp"
+            android:contentDescription="@string/quick_timer_long">
+            <ImageView
+                style="@style/CommandWidgetIcon"
+                android:contentDescription="@null"
+                android:src="@drawable/quick_timer" />
+            <TextView
+                style="@style/CommandWidgetLabel"
+                android:text="@string/timer" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        style="@style/CommandWidgetRow"
+        android:layout_marginTop="4dp">
+        <LinearLayout
+            android:id="@+id/widget_place"
+            style="@style/CommandWidgetControl"
+            android:contentDescription="@string/map">
+            <ImageView
+                style="@style/CommandWidgetIcon"
+                android:contentDescription="@null"
+                android:src="@drawable/quick_place" />
+            <TextView
+                style="@style/CommandWidgetLabel"
+                android:text="@string/quick_place_short" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/widget_catalog"
+            style="@style/CommandWidgetControl"
+            android:layout_marginStart="4dp"
+            android:contentDescription="@string/catalog">
+            <ImageView
+                style="@style/CommandWidgetIcon"
+                android:contentDescription="@null"
+                android:src="@drawable/quick_catalog" />
+            <TextView
+                style="@style/CommandWidgetLabel"
+                android:text="@string/widget_catalog" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

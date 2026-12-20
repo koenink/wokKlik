@@ -1,0 +1,4 @@
+<resources>
+    <string name="step_drag">把“%1$s”拖到“%2$s”</string>
+    <string name="screen_role_drag">可拖动</string>
+</resources>

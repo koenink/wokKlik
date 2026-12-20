@@ -1,0 +1,89 @@
+id	family	expected	text
+trial-en-001	brief	WIFI	Show me the Wi-Fi settings.
+trial-en-002	brief	BLUETOOTH	Go to the Bluetooth settings page.
+trial-en-003	brief	DISPLAY	Bring up display settings.
+trial-en-004	brief	SOUND	Open the sound settings for me.
+trial-en-005	brief	BATTERY	Take me to Battery Saver settings.
+trial-en-006	brief	SETTINGS	Launch Settings.
+trial-en-007	brief	CAMERA	Pull up the camera.
+trial-en-008	brief	CALCULATOR	I need the calculator open.
+trial-en-009	brief	MAPS	Go to Maps.
+trial-en-010	brief	BROWSER	Open my web browser.
+trial-en-011	brief	ALARMS	Show my list of alarms.
+trial-en-012	brief	CALENDAR	Bring up the calendar.
+trial-en-013	brief	CONTACTS	Take me to my contacts.
+trial-en-014	brief	FILES	Open the file manager.
+trial-en-015	brief	GALLERY	Launch Gallery.
+trial-en-016	brief	MUSIC	Pull up my music app.
+trial-en-017	brief	APPS	Show me the app settings page.
+trial-en-018	brief	NETWORK	Go to Network and Internet settings.
+trial-en-019	brief	STORAGE	Open storage settings.
+trial-en-020	brief	LANGUAGE	Take me to the language settings.
+trial-en-021	brief	DATE_TIME	Bring up Date and Time settings.
+trial-en-022	brief	ACCESSIBILITY	Open the accessibility menu in Settings.
+trial-en-023	spoken	WIFI	Hey, could you get me to the page where all the Wi-Fi settings are?
+trial-en-024	spoken	BLUETOOTH	Bluetooth settings, can you put those on screen for a second?
+trial-en-025	spoken	DISPLAY	I keep scrolling past it. Could you open the display section of Settings?
+trial-en-026	spoken	SOUND	Can we go straight to the sound settings on this phone?
+trial-en-027	spoken	BATTERY	I'd like to see the settings for Battery Saver, please.
+trial-en-028	spoken	SETTINGS	Could you take me back to the main screen of the Settings app?
+trial-en-029	spoken	CAMERA	Quick, can you get the camera app up for me?
+trial-en-030	spoken	CALCULATOR	I've got some math to do. Mind opening the calculator?
+trial-en-031	spoken	MAPS	I'm heading out soon, so let's bring up the maps app.
+trial-en-032	spoken	BROWSER	Could I get my usual browser open, please?
+trial-en-033	spoken	ALARMS	Let's have a look at the alarm list in the clock app.
+trial-en-034	spoken	CALENDAR	Hang on a sec, would you pull up my calendar?
+trial-en-035	spoken	CONTACTS	Can you get my address book up on the screen?
+trial-en-036	spoken	FILES	I can take it from here if you open the Files app for me.
+trial-en-037	spoken	GALLERY	I'd like to look through my pictures. Could you open the gallery?
+trial-en-038	spoken	MUSIC	Hey, will you bring up the app I use for music?
+trial-en-039	spoken	APPS	Can you get me to the Apps section of my phone settings?
+trial-en-040	spoken	NETWORK	It's the Network and Internet page in Settings I want to open.
+trial-en-041	spoken	STORAGE	Where was I? Oh yeah, take me to the storage page in Settings.
+trial-en-042	spoken	LANGUAGE	Would you mind pulling up the phone's language settings?
+trial-en-043	spoken	DATE_TIME	Let's go to the settings for the date and time, if you can.
+trial-en-044	spoken	ACCESSIBILITY	I always forget where it is. Can you take me to accessibility settings?
+trial-en-045	no-intent	-	I already have Wi-Fi settings open.
+trial-en-046	no-intent	-	Don't go into Bluetooth settings.
+trial-en-047	no-intent	-	The guide says “open display settings.”
+trial-en-048	no-intent	-	Sound settings can wait.
+trial-en-049	no-intent	-	I never found the Battery Saver settings yesterday.
+trial-en-050	no-intent	-	Forget what I said about opening Settings.
+trial-en-051	no-intent	-	My camera app keeps closing.
+trial-en-052	no-intent	-	There's a button that says “Launch Calculator.”
+trial-en-053	no-intent	-	I didn't ask you to open Maps.
+trial-en-054	no-intent	-	The browser was open when I picked up the phone.
+trial-en-055	no-intent	-	No need to pull up my alarms after all.
+trial-en-056	no-intent	-	I almost said “open the calendar.”
+trial-en-057	no-intent	-	I'm done looking at my contacts.
+trial-en-058	no-intent	-	Leave the file manager closed.
+trial-en-059	no-intent	-	The gallery used to open faster.
+trial-en-060	no-intent	-	I'm trying to remember which music app I installed.
+trial-en-061	no-intent	-	That screenshot shows the Apps page in Settings.
+trial-en-062	no-intent	-	I was just reading about the Network and Internet settings.
+trial-en-063	no-intent	-	Never mind about the storage page.
+trial-en-064	no-intent	-	“Go to language settings” was part of the example.
+trial-en-065	no-intent	-	Date and time settings look fine to me.
+trial-en-066	no-intent	-	I know how to get to accessibility settings now.
+trial-en-067	unsupported	-	Connect me to the guest Wi-Fi.
+trial-en-068	unsupported	-	Pair my headphones over Bluetooth.
+trial-en-069	unsupported	-	Turn the screen brightness all the way down.
+trial-en-070	unsupported	-	Mute the ringtone until noon.
+trial-en-071	unsupported	-	Switch on Battery Saver at twenty percent.
+trial-en-072	unsupported	-	Reset all the phone settings to their defaults.
+trial-en-073	unsupported	-	Take a selfie in three seconds.
+trial-en-074	unsupported	-	What's eighteen percent of forty-five?
+trial-en-075	unsupported	-	Give me directions to the nearest train station.
+trial-en-076	unsupported	-	Search my messages for easy bread recipes.
+trial-en-077	unsupported	-	Cancel my first alarm tomorrow.
+trial-en-078	unsupported	-	Read me my next two appointments.
+trial-en-079	unsupported	-	Call the last person I added to my contacts.
+trial-en-080	unsupported	-	Rename the newest file in Downloads to notes.
+trial-en-081	unsupported	-	Send my most recent photo to the family chat.
+trial-en-082	unsupported	-	Play something upbeat on shuffle.
+trial-en-083	unsupported	-	Uninstall the apps I haven't used this year.
+trial-en-084	unsupported	-	Turn off mobile data when I'm roaming.
+trial-en-085	unsupported	-	Tell me how much free storage I have left.
+trial-en-086	unsupported	-	Change the phone language to Italian.
+trial-en-087	unsupported	-	Set my time zone to Tokyo.
+trial-en-088	unsupported	-	Make the phone read this screen aloud.

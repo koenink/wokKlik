@@ -1,0 +1,16 @@
+<resources>
+    <string name="call_title">Pip · 实时屏幕与麦克风</string>
+    <string name="call_connecting">正在连接 GPT-Live…</string>
+    <string name="call_prompt">我在听</string>
+    <string name="call_active">正在与 OpenAI 共享</string>
+    <string name="call_expired">实时会话已满 10 分钟，已自动结束。</string>
+    <string name="call_unavailable">无法启动 GPT-Live。请检查网络、屏幕共享权限和设备的视频支持。</string>
+    <string name="call_lost">实时会话已断开。已停止共享屏幕和麦克风。</string>
+    <string name="call_access">此 API 密钥无法使用 GPT-Live 1.2。请检查 OpenAI 项目的访问权限。</string>
+    <string name="call_repeat">我没能听清完整的请求。请再说一遍。</string>
+    <string name="call_busy">上一个请求仍在执行中。</string>
+    <string name="call_moved">开始前屏幕已变化，请在新画面上再说一次。</string>
+    <string name="call_interrupted">已停止上一个操作。</string>
+    <string name="call_handoff">已停止共享。请在 Pip 中继续。</string>
+    <string name="call_ended">已停止共享屏幕和麦克风。</string>
+</resources>

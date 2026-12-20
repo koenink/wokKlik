@@ -1,0 +1,26 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="timer"
+        android:icon="@drawable/quick_timer"
+        android:shortcutShortLabel="@string/timer"
+        android:shortcutLongLabel="@string/quick_timer_long">
+        <intent android:action="dev.freedive.quick.TIMER"
+            android:targetPackage="dev.freedive"
+            android:targetClass="dev.freedive.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="catalog"
+        android:icon="@drawable/quick_catalog"
+        android:shortcutShortLabel="@string/catalog_title"
+        android:shortcutLongLabel="@string/catalog">
+        <intent android:action="dev.freedive.quick.CATALOG"
+            android:targetPackage="dev.freedive"
+            android:targetClass="dev.freedive.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="place"
+        android:icon="@drawable/quick_place"
+        android:shortcutShortLabel="@string/quick_place_short"
+        android:shortcutLongLabel="@string/map">
+        <intent android:action="dev.freedive.quick.PLACE"
+            android:targetPackage="dev.freedive"
+            android:targetClass="dev.freedive.MainActivity" />
+    </shortcut>
+</shortcuts>

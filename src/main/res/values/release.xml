@@ -1,0 +1,31 @@
+<resources>
+    <string name="catalog">Browse commands</string>
+    <string name="catalog_title">Commands</string>
+    <string name="catalog_hint">Search</string>
+    <string name="catalog_help">Find an app or settings page in 32 languages. Try “cámara” or “電卓”. Actions here need confirmation.</string>
+    <string name="close">Close</string>
+    <string name="catalog_empty">No matching commands. Try “camera” or “地图”.</string>
+    <string name="timer">Timer</string>
+    <string name="map">Find a place</string>
+    <string name="day">Pick a date</string>
+    <string name="duration">Duration</string>
+    <string name="seconds">Seconds</string>
+    <string name="minutes">Minutes</string>
+    <string name="hours">Hours</string>
+    <string name="duration_error">Use whole units, 1 sec to 24 hours.</string>
+    <string name="timer_disclosure">The screen stays on while the timer runs. Leaving Freedive stops the timer.</string>
+    <string name="timer_question">Start a %1$s countdown? The screen stays on. Leaving Freedive stops the timer.</string>
+    <string name="timer_replace">Replace the timer with %1$s? The screen stays on. Leaving Freedive stops the timer.</string>
+    <string name="timer_started">Timer running. Keep Freedive open.</string>
+    <string name="timer_on_hold">Timer paused. Resume or tap Stop to clear it.</string>
+    <string name="timer_done">Time’s up</string>
+    <string name="timer_paused">%1$s · Paused</string>
+    <string name="timer_left">%1$s remaining</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="web_search">Search %1$s for “%2$s”</string>
+    <string name="place">Place name</string>
+    <string name="place_error">Enter one place.</string>
+    <string name="map_question">Search for “%1$s”? The map app will receive this text and may go online.</string>
+    <string name="calendar_question">Open %1$s in your calendar?</string>
+</resources>

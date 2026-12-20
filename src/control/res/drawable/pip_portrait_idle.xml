@@ -1,0 +1,6 @@
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/pip_idle" android:duration="3300" />
+    <item android:drawable="@drawable/pip_blink" android:duration="120" />
+    <item android:drawable="@drawable/pip_idle" android:duration="5100" />
+    <item android:drawable="@drawable/pip_blink" android:duration="140" />
+</animation-list>

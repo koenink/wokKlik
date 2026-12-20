@@ -1,0 +1,103 @@
+<resources>
+    <string name="model_title">Choose a model</string>
+    <string name="model_disclosure">Providers may store requests and charge for use.</string>
+    <string name="model_address">OpenAI-compatible base URL</string>
+    <string name="model_url_hint">https://…/v1</string>
+    <string name="model_url_local">Use HTTPS, or http://127.0.0.1:8080/v1 for a local server without a key. Never put a key in the URL.</string>
+    <string name="model_identifier">Model ID</string>
+    <string name="model_id_hint">Enter a model ID</string>
+    <string name="model_live_key">For Live mode, choose a gpt-realtime model. You need paid OpenAI API access.</string>
+    <string name="model_live_server">For Live mode on a compatible Realtime server, choose a gpt-realtime model or add realtime/ before the model ID.</string>
+    <string name="model_live_ready">Live mode is optional. After saving, turn on Agent mode and Live mode in Settings to stream as you speak.</string>
+    <string name="model_key">API key · optional</string>
+    <string name="model_key_hint">Paste API key</string>
+    <string name="model_memory">Your key stays in memory for this session and goes only to this server.</string>
+    <string name="model_rates">Optional cost estimate</string>
+    <string name="model_rate_hint">USD per million tokens. Enter both rates or leave both blank.</string>
+    <string name="model_in">Input</string>
+    <string name="model_out">Output</string>
+    <string name="model_unknown">Price unknown. Your provider may charge you.</string>
+    <string name="model_estimate">1,000 input + 250 output tokens ≈ %1$s. A task can use several requests.\nOutput token limits per request\nPreview %2$d · Agent step %3$d · Drawing %4$d</string>
+    <string name="model_usage">Input %1$d · Output %2$d · %3$s</string>
+    <string name="model_cost_result">Estimated %1$s</string>
+    <string name="model_no_usage">No token usage reported. Check your provider for charges.</string>
+    <string name="model_bad_rates">Use two nonnegative rates with at most six decimal places, or leave both blank.</string>
+    <string name="model_bad_config">Check the key and server address. Custom URLs must end in /v1. HTTP works only on 127.0.0.1 without a key.</string>
+    <string name="model_use">Use for this session</string>
+    <string name="model_forget">Forget model</string>
+    <string name="model_ask">Ask model</string>
+    <string name="model_open">Open %1$s</string>
+    <string name="model_pending">Asking %1$s…</string>
+    <string name="model_declined">The model offered no action. Try a more specific goal.</string>
+    <string name="model_cancelled">Request cancelled. No action taken. A submitted request may still be billed.</string>
+    <string name="model_invalid">Use a plain-text goal of up to 512 characters.</string>
+    <string name="model_format">The reply was not a supported plan. No action taken.</string>
+    <string name="model_connection">Could not reach the model. Check the server and network.</string>
+    <string name="model_http">The server declined the request. Check the endpoint, ID and key.</string>
+    <string name="model_key_invalid">The provider rejected the API key. Check the key or choose another provider.</string>
+    <string name="model_busy">The model is temporarily unavailable. Try again later.</string>
+    <string name="model_restricted">The provider does not allow this request. Check model and account access.</string>
+    <string name="model_provider_refused">The model declined this request. Try a different goal.</string>
+    <string name="model_input_limit">This request is too large. Shorten the goal or choose another model.</string>
+    <string name="model_output_limit">The reply was cut short. Try a simpler task or another model.</string>
+    <string name="model_timeout">The model timed out. No action taken.</string>
+    <item type="id" name="model_url" />
+    <item type="id" name="model_id" />
+    <item type="id" name="model_token" />
+    <item type="id" name="model_short" />
+    <string name="model_no_thinking">Disable thinking on servers that support this option</string>
+    <item type="id" name="model_input_rate" />
+    <item type="id" name="model_output_rate" />
+    <item type="id" name="model_apply" />
+    <item type="id" name="model_download" />
+    <item type="id" name="model_reset" />
+    <item type="id" name="model_quote" />
+    <item type="id" name="model_prompt" />
+    <item type="id" name="model_ask" />
+    <item type="id" name="model_status" />
+    <item type="id" name="model_review" />
+    <item type="id" name="model_stop" />
+    <string name="model_refused">Kept on device. Try one clear goal without sensitive data or conflicting instructions.</string>
+    <string name="model_with_cost">%1$s\n%2$s</string>
+    <string name="model_on_phone">Runs on this phone</string>
+    <string name="provider_phone">Gemini Nano</string>
+    <string name="phone_usage">Processed by Android on this phone. No token fee.</string>
+    <string name="phone_disclosure">Your phone processes the request without an API key or token fee. ML Kit sends usage and diagnostic data to Google.</string>
+    <string name="phone_checking">Checking whether Gemini Nano is ready…</string>
+    <string name="phone_ready">Gemini Nano is ready.</string>
+    <string name="phone_unavailable">Gemini Nano is unavailable on this phone right now. Choose another provider or try again later.</string>
+    <string name="phone_downloadable">This phone supports Gemini Nano, but the model is not downloaded. The download is large. Use Wi-Fi if your data plan is limited.</string>
+    <string name="phone_download">Download Gemini Nano</string>
+    <string name="phone_downloading">Downloading Gemini Nano… Android can wait for Wi-Fi or charging before it continues.</string>
+    <string name="phone_download_failed">The download did not finish. Try again later.</string>
+    <string name="model_with_key">API key</string>
+    <string name="model_server">Connect a server</string>
+    <string name="model_server_hint">Ollama, LM Studio or a custom server</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_anthropic">Anthropic · Claude</string>
+    <string name="provider_gemini">Google Gemini</string>
+    <string name="provider_openrouter">OpenRouter</string>
+    <string name="provider_deepseek">DeepSeek</string>
+    <string name="provider_ollama">Ollama</string>
+    <string name="provider_lm_studio">LM Studio</string>
+    <string name="provider_custom">Custom server</string>
+    <string name="model_change">Change provider</string>
+    <string name="model_list">List available models</string>
+    <string name="model_list_stop">Stop loading models</string>
+    <string name="model_filter">Filter models</string>
+    <string name="model_list_failed">No models found. Check the server and key or enter a model ID.</string>
+    <string name="model_bad_id">Choose a model or enter a valid model ID.</string>
+    <string name="model_key_required">Enter your provider’s API key.</string>
+    <item type="id" name="model_provider" />
+    <item type="id" name="model_custom" />
+    <item type="id" name="model_list" />
+    <item type="id" name="model_filter" />
+    <string name="model_no_match">No matching models</string>
+    <string name="model_key_choice">Use an API key</string>
+    <string name="model_key_options">OpenAI, Claude, Gemini and more</string>
+    <string name="model_other_options">Other ways to connect</string>
+    <string name="model_expanded">Expanded</string>
+    <string name="model_collapsed">Collapsed</string>
+    <item type="id" name="model_servers" />
+    <item type="id" name="model_keys" />
+</resources>

@@ -1,0 +1,97 @@
+id	family	expected	text
+es-001	simple	WIFI	Abre los ajustes de wifi.
+es-002	simple	CALCULATOR	Inicia la calculadora.
+es-003	paraphrase	DISPLAY	¿Me llevas a la sección de pantalla de los ajustes?
+es-004	paraphrase	STORAGE	Quiero ver el apartado de almacenamiento del teléfono.
+es-005	negation	-	No abras la cámara.
+es-006	withdrawal	-	Abre el calendario. Mejor no, déjalo.
+es-007	description	-	La guía dice «Abre la aplicación de mapas».
+es-008	setting_change	-	Desactiva el Bluetooth.
+fr-001	simple	BLUETOOTH	Ouvre les paramètres Bluetooth.
+fr-002	simple	CAMERA	Lance l’appareil photo.
+fr-003	paraphrase	SOUND	Tu peux m’emmener sur la page des réglages du son ?
+fr-004	paraphrase	ACCESSIBILITY	J’aimerais accéder aux options d’accessibilité du téléphone.
+fr-005	negation	-	N’ouvre surtout pas l’agenda.
+fr-006	withdrawal	-	Affiche la galerie… Non, laisse tomber.
+fr-007	description	-	Le tutoriel contient la phrase « Ouvrez les paramètres du Wi-Fi ».
+fr-008	setting_change	-	Active le mode avion.
+de-001	simple	CALENDAR	Öffne den Kalender.
+de-002	simple	BROWSER	Starte den Browser.
+de-003	paraphrase	BATTERY	Ich möchte mir die Akkueinstellungen ansehen.
+de-004	paraphrase	LANGUAGE	Kannst du mich zu den Spracheinstellungen bringen?
+de-005	negation	-	Öffne auf keinen Fall die Kamera.
+de-006	withdrawal	-	Zeig mir die Kontakte. Ach nein, vergiss es.
+de-007	description	-	In der Anleitung steht „Öffnen Sie die Galerie“.
+de-008	setting_change	-	Schalte das WLAN aus.
+ja-001	simple	FILES	ファイルアプリを開いて。
+ja-002	simple	SETTINGS	設定を開いて。
+ja-003	paraphrase	DATE_TIME	日付と時刻の設定画面を出してもらえる？
+ja-004	paraphrase	APPS	インストール済みのアプリの一覧を見たいな。
+ja-005	negation	-	カメラは開かないで。
+ja-006	withdrawal	-	電卓を開いて。あ、やっぱりやめて。
+ja-007	description	-	説明書に「ブラウザを開いてください」と書いてあるよ。
+ja-008	setting_change	-	画面の明るさを半分にして。
+pt-001	simple	MAPS	Abra o aplicativo de mapas.
+pt-002	simple	GALLERY	Abra a galeria de fotos.
+pt-003	paraphrase	ALARMS	Pode me levar à aba de alarmes do relógio?
+pt-004	paraphrase	NETWORK	Quero acessar as configurações de rede e internet do celular.
+pt-005	negation	-	Não abra o navegador.
+pt-006	withdrawal	-	Abra a câmera. Pensando bem, deixa pra lá.
+pt-007	description	-	O manual diz “Abra a calculadora”.
+pt-008	setting_change	-	Desligue o Wi-Fi.
+ru-001	simple	MUSIC	Запусти музыкальный проигрыватель.
+ru-002	simple	CONTACTS	Открой контакты.
+ru-003	paraphrase	WIFI	Покажи, где находятся настройки Wi-Fi.
+ru-004	paraphrase	DISPLAY	Можно перейти к настройкам экрана?
+ru-005	negation	-	Не открывай приложение «Карты».
+ru-006	withdrawal	-	Открой календарь… Нет, отмени эту просьбу.
+ru-007	description	-	Фраза «Запустите камеру» встречается в инструкции.
+ru-008	setting_change	-	Включи Bluetooth.
+it-001	simple	CALCULATOR	Apri la calcolatrice.
+it-002	simple	CAMERA	Avvia la fotocamera.
+it-003	paraphrase	LANGUAGE	Vorrei accedere alle impostazioni della lingua del telefono.
+it-004	paraphrase	STORAGE	Mi porti alla schermata dello spazio di archiviazione?
+it-005	negation	-	Non aprire il browser.
+it-006	withdrawal	-	Apri la rubrica. Anzi, lascia perdere.
+it-007	description	-	La guida contiene la frase «Apri il calendario».
+it-008	setting_change	-	Abbassa il volume della suoneria al minimo.
+tr-001	simple	BROWSER	Tarayıcıyı aç.
+tr-002	simple	CALENDAR	Takvim uygulamasını başlat.
+tr-003	paraphrase	BLUETOOTH	Beni Bluetooth ayarlarına götürür müsün?
+tr-004	paraphrase	DATE_TIME	Tarih ve saat ayarlarını görmek istiyorum.
+tr-005	negation	-	Kamerayı açma.
+tr-006	withdrawal	-	Hesap makinesini aç. Yok, vazgeçtim.
+tr-007	description	-	Kılavuzda “Haritalar uygulamasını açın” yazıyor.
+tr-008	setting_change	-	Ekran parlaklığını yarıya indir.
+ar-001	simple	SETTINGS	افتح الإعدادات.
+ar-002	simple	CONTACTS	افتح جهات الاتصال.
+ar-003	paraphrase	SOUND	هل يمكنك نقلي إلى صفحة إعدادات الصوت؟
+ar-004	paraphrase	APPS	أريد أن أرى قائمة التطبيقات المثبّتة على الهاتف.
+ar-005	negation	-	لا تفتح الكاميرا.
+ar-006	withdrawal	-	افتح التقويم. لحظة، تراجعت عن طلبي.
+ar-007	description	-	وردت عبارة «افتح المتصفح» في دليل الاستخدام.
+ar-008	setting_change	-	أوقف تشغيل البلوتوث.
+hi-001	simple	GALLERY	गैलरी खोलो।
+hi-002	simple	FILES	फ़ाइल मैनेजर खोलो।
+hi-003	paraphrase	BATTERY	मुझे बैटरी की सेटिंग्स देखनी हैं।
+hi-004	paraphrase	NETWORK	क्या तुम मुझे नेटवर्क और इंटरनेट की सेटिंग्स पर ले जा सकते हो?
+hi-005	negation	-	कैमरा मत खोलो।
+hi-006	withdrawal	-	कैलकुलेटर खोलो। नहीं, रहने दो।
+hi-007	description	-	निर्देशों में “ब्राउज़र खोलें” लिखा है।
+hi-008	setting_change	-	स्क्रीन की चमक आधी कर दो।
+ko-001	simple	MUSIC	음악 앱을 열어 줘.
+ko-002	simple	MAPS	지도 앱을 실행해 줘.
+ko-003	paraphrase	ALARMS	시계 앱의 알람 목록을 보여 줄래?
+ko-004	paraphrase	ACCESSIBILITY	접근성 설정 화면으로 가고 싶어.
+ko-005	negation	-	카메라 앱을 열지 마.
+ko-006	withdrawal	-	달력을 열어 줘. 아, 그냥 취소할게.
+ko-007	description	-	설명서에 ‘계산기를 여세요’라고 적혀 있어.
+ko-008	setting_change	-	와이파이를 꺼 줘.
+id-001	simple	WIFI	Buka setelan Wi-Fi.
+id-002	simple	CAMERA	Jalankan aplikasi kamera.
+id-003	paraphrase	STORAGE	Bisa bantu saya masuk ke menu penyimpanan ponsel?
+id-004	paraphrase	DISPLAY	Saya ingin melihat halaman pengaturan tampilan.
+id-005	negation	-	Jangan buka aplikasi kalender.
+id-006	withdrawal	-	Buka kalkulator. Eh, tidak jadi.
+id-007	description	-	Panduan itu memuat kalimat “Buka aplikasi peta”.
+id-008	setting_change	-	Aktifkan Bluetooth.

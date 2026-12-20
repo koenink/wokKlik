@@ -1,0 +1,21 @@
+<resources>
+    <item type="id" name="language" />
+    <item type="id" name="speak" />
+    <item type="id" name="speech_code" />
+    <item type="id" name="speech_row" />
+    <string name="voice_language">Speech language</string>
+    <string name="voice_choice">Speech · %1$s</string>
+    <string name="voice_default">Device default</string>
+    <string name="voice_available">On-device speech engine detected. Language packs depend on your phone.</string>
+    <string name="voice_absent">No on-device speech engine. Type a command instead.</string>
+    <string name="language_changed">Language set. Tap Speak to try it.</string>
+    <string name="voice_more">More languages</string>
+    <string name="voice_loading">Checking speech languages…</string>
+    <string name="voice_installed">Installed speech languages</string>
+    <string name="voice_unverified">Phone languages. Speech support varies by device.</string>
+    <string name="voice_no_packs">No speech packs detected. You can still type.</string>
+    <string name="voice_code_hint">Name or code, e.g. fr-CA</string>
+    <string name="voice_no_match">No matches. You can enter a language code.</string>
+    <string name="voice_use_code">Use code</string>
+    <string name="voice_code_error">Choose a language or enter a code like fr-CA.</string>
+</resources>

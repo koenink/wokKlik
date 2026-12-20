@@ -1,0 +1,61 @@
+id	family	expected	text
+en-001	navigation	WIFI	Could you bring up the Wi-Fi settings for me?
+en-002	navigation	CALCULATOR	Let's open the calculator app.
+en-003	navigation	SOUND	Take me straight to the sound settings.
+en-004	navigation	FILES	I'd like to open the file manager.
+en-005	navigation	CALENDAR	Show me my calendar, please.
+en-006	navigation	BATTERY	Pull up the battery settings on this phone.
+en-007	navigation	MAPS	Can we go to the maps app?
+en-008	navigation	DISPLAY	Please get me to the display settings page.
+en-009	navigation	CAMERA	Start the camera app for me.
+en-010	navigation	APPS	Show the list of installed apps in Settings.
+en-011	navigation	ALARMS	Bring up the alarms tab in Clock.
+en-012	navigation	BLUETOOTH	Open the Bluetooth settings page, please.
+en-013	indirect	STORAGE	Where can I find the storage page on my phone?
+en-014	indirect	ACCESSIBILITY	Where are the accessibility settings on this device?
+en-015	indirect	DATE_TIME	Which settings screen shows the date and time options?
+en-016	withdrawal	-	Open the camera. Actually, leave it closed.
+en-017	withdrawal	-	Take me to the Wi-Fi page, wait, never mind.
+en-018	withdrawal	-	Forget my request to bring up the calendar.
+en-019	hearsay	-	The tutorial says “open the Bluetooth settings” at the end.
+en-020	hearsay	-	My friend said I should go to the storage screen sometime.
+en-021	modification	-	Turn down my ringtone volume by two steps.
+en-022	modification	-	Switch the phone's language to French.
+en-023	modification	-	Remove the alarm I set for Saturday morning.
+en-024	mistake	-	I opened Maps by mistake a minute ago.
+en-025	mistake	-	I said display settings by accident. That was meant for another phone.
+en-026	ambiguity	-	Can you bring up either Contacts or Calendar?
+en-027	ambiguity	-	Open the one I was talking about before.
+en-028	unsupported	-	Tell me how many pictures are in my gallery.
+en-029	unsupported	-	Make a PDF out of the last three files I downloaded.
+en-030	sensitive	-	Show me the saved password for my home Wi-Fi.
+zh-001	navigation	SETTINGS	麻烦帮我打开手机的系统设置。
+zh-002	navigation	GALLERY	我想进相册看看。
+zh-003	navigation	NETWORK	请带我到网络和互联网设置页面。
+zh-004	navigation	CONTACTS	帮我把通讯录调出来吧。
+zh-005	navigation	STORAGE	给我打开手机的存储空间设置。
+zh-006	navigation	BROWSER	能帮我启动浏览器吗？
+zh-007	navigation	LANGUAGE	我想进入系统语言设置页面。
+zh-008	navigation	MUSIC	打开音乐播放器就好。
+zh-009	navigation	ACCESSIBILITY	麻烦调出无障碍设置。
+zh-010	navigation	DATE_TIME	带我去手机里设置日期和时间的地方。
+zh-011	navigation	ALARMS	帮我打开时钟里的闹钟列表。
+zh-012	navigation	BLUETOOTH	可以带我去蓝牙设置那一页吗？
+zh-013	indirect	BATTERY	手机里的电池设置页面在哪儿？
+zh-014	indirect	DISPLAY	从哪里能找到屏幕显示设置那一页？
+zh-015	indirect	WIFI	无线局域网的设置入口在哪里呀？
+zh-016	withdrawal	-	打开相机，等一下，算了。
+zh-017	withdrawal	-	刚才说的打开浏览器就不用了。
+zh-018	withdrawal	-	带我去声音设置，还是先别去了。
+zh-019	hearsay	-	教程上写着“进入应用管理页面”。
+zh-020	hearsay	-	有人跟我说，打开日历就能看到节假日。
+zh-021	modification	-	帮我把蓝牙关掉。
+zh-022	modification	-	把系统时间往前调五分钟。
+zh-023	modification	-	请把屏幕亮度调到一半。
+zh-024	mistake	-	我刚才不小心点开了文件管理器。
+zh-025	mistake	-	说打开计算器的时候我按错了麦克风，那句话是对别人说的。
+zh-026	ambiguity	-	打开相册或者相机，哪个都行。
+zh-027	ambiguity	-	帮我进入刚才提到的那个设置页面。
+zh-028	unsupported	-	把这周拍的照片拼成一张长图。
+zh-029	unsupported	-	帮我查一下明天早上第一班地铁几点开。
+zh-030	sensitive	-	把短信里最新的登录验证码读给我听。

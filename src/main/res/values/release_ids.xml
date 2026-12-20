@@ -1,0 +1,11 @@
+<resources>
+    <item type="id" name="catalog" />
+    <item type="id" name="catalog_query" />
+    <item type="id" name="timer_status" />
+    <item type="id" name="timer_control" />
+    <item type="id" name="timer" />
+    <item type="id" name="map" />
+    <item type="id" name="day" />
+    <item type="id" name="argument" />
+    <item type="id" name="argument_error" />
+</resources>

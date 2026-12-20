@@ -1,0 +1,6 @@
+<resources>
+    <string name="quick_timer_long">设置计时器</string>
+    <string name="quick_place_short">地点</string>
+    <string name="quick_tile">新指令</string>
+    <string name="quick_description">输入 Freedive 指令</string>
+</resources>

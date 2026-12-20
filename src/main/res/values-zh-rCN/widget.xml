@@ -1,0 +1,6 @@
+<resources>
+    <string name="widget_name">Freedive 快捷入口</string>
+    <string name="widget_description">输入指令、设置计时器、查找地点或浏览指令。</string>
+    <string name="widget_compose">输入</string>
+    <string name="widget_catalog">指令</string>
+</resources>

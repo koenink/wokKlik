@@ -1,0 +1,7 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/pip_sky" />
+    <foreground>
+        <inset android:drawable="@drawable/pip_idle" android:inset="18%" />
+    </foreground>
+    <monochrome android:drawable="@drawable/pip_silhouette" />
+</adaptive-icon>

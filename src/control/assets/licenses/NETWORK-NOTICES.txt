@@ -1,0 +1,29 @@
+Freedive Control networking libraries
+
+OkHttp 5.3.2
+Copyright 2019 Square, Inc.
+https://github.com/square/okhttp/tree/parent-5.3.2
+
+Okio 3.16.4
+Copyright 2013 Square, Inc.
+https://github.com/square/okio/tree/parent-3.16.4
+
+Both libraries are distributed under the Apache License, Version 2.0.
+The full license is included in Apache-2.0.txt in this directory.
+
+Public Suffix List
+
+OkHttp includes PublicSuffixDatabase.list compiled from the Public Suffix
+List, which is subject to the Mozilla Public License, Version 2.0.
+https://mozilla.org/MPL/2.0/
+https://publicsuffix.org/list/public_suffix_list.dat
+
+The source corresponding to this copy is available at
+https://github.com/square/okhttp/blob/parent-5.3.2/okhttp/src/jvmTest/resources/okhttp3/internal/publicsuffix/public_suffix_list.dat
+
+WebRTC Android SDK 150.7871.10
+https://github.com/webrtc-sdk/android
+https://webrtc.googlesource.com/src/
+
+The WebRTC library uses the BSD 3-Clause license in WebRTC.txt.
+The Android distribution project includes the MIT license in WebRTC-SDK.txt.

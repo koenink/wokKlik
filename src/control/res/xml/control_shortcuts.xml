@@ -1,0 +1,16 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="ask_pip"
+        android:icon="@mipmap/ic_freedive"
+        android:shortcutShortLabel="@string/quick_tile">
+        <intent android:action="dev.freedive.quick.ASK_PIP"
+            android:targetPackage="dev.freedive.control"
+            android:targetClass="dev.freedive.PipEntry" />
+    </shortcut>
+    <shortcut android:shortcutId="pip_settings"
+        android:icon="@drawable/pip_shortcut_settings"
+        android:shortcutShortLabel="@string/pip_settings">
+        <intent android:action="dev.freedive.quick.PIP_SETTINGS"
+            android:targetPackage="dev.freedive.control"
+            android:targetClass="dev.freedive.PipEntry" />
+    </shortcut>
+</shortcuts>

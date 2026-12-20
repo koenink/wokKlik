@@ -1,0 +1,29 @@
+<resources>
+    <string name="guide_brand" translatable="false">Freedive</string>
+    <string name="guide_short_filter">Filter</string>
+    <string name="guide_short_prompt">Ask</string>
+    <string name="guide_search_hint">Where is Search?</string>
+    <string name="guide_match">Match found. Tap Find to check.</string>
+    <string name="guide_review">Review %1$s in Freedive.</string>
+    <string name="guide_suggestion">Did you mean “%1$s”?</string>
+    <string name="guide_review_app">Look up the app “%1$s” in Freedive.</string>
+    <string name="guide_review_timer">Review a %1$s countdown in Freedive.</string>
+    <string name="guide_review_place">Review a map search for “%1$s” in Freedive.</string>
+    <string name="guide_review_date">Review the calendar for %1$s in Freedive.</string>
+    <string name="guide_review_failed">Could not open the preview. Try the command in Freedive.</string>
+    <string name="guide_labels">Labels</string>
+    <string name="guide_back">Back</string>
+    <string name="guide_filter">Filter visible labels</string>
+    <string name="guide_choices">Tap a label to highlight it. Nothing will open.</string>
+    <string name="guide_previous">Previous page of labels</string>
+    <string name="guide_next">Next page of labels</string>
+    <string name="guide_page_range">Labels %1$d to %2$d of %3$d. %4$s</string>
+    <string name="guide_last_label">Label %1$d of %1$d. %2$s</string>
+    <string name="guide_page_hint">Tap to highlight.</string>
+    <string name="guide_choices_empty">No matching labels. Try a shorter search.</string>
+    <string name="guide_choose_exact">Tap a label or type its full name.</string>
+    <string name="guide_ambiguous">Multiple matches. Choose a different label.</string>
+    <string name="guide_count">%1$s × %2$d</string>
+    <string name="guide_highlight">Highlighted label</string>
+    <string name="guide_annotation">Screen annotation</string>
+</resources>

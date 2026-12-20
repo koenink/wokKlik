@@ -1,0 +1,5 @@
+<resources>
+    <item type="id" name="suggestion" />
+    <string name="suggestion">Preview “%1$s”</string>
+    <string name="suggestion_help">Did you mean this command?</string>
+</resources>

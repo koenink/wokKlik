@@ -1,0 +1,17 @@
+<resources>
+    <string name="quick_tile">问问 Pip</string>
+    <string name="quick_description">在当前应用上方打开 Pip</string>
+    <string name="pip_entries">随时打开 Pip</string>
+    <string name="pip_entries_detail">快捷设置、助手手势和快捷方式</string>
+    <string name="pip_entries_intro">无需离开当前应用就能向 Pip 提问。想说话时，点按麦克风。</string>
+    <string name="pip_tile">快捷设置</string>
+    <string name="pip_tile_help">从屏幕顶部向下滑动两次，点按“编辑”，将“问问 Pip”拖到快捷设置中。</string>
+    <string name="pip_tile_add">添加“问问 Pip”</string>
+    <string name="pip_tile_added">已添加“问问 Pip”</string>
+    <string name="pip_gesture">助手手势</string>
+    <string name="pip_gesture_help">将 Freedive 设为默认数字助理，就能使用手机的助手手势打开 Pip。</string>
+    <string name="pip_choose_assistant">选择助理</string>
+    <string name="pip_change_assistant">已选择 Freedive · 更改</string>
+    <string name="pip_shortcuts">主屏幕</string>
+    <string name="pip_shortcuts_help">长按 Freedive 图标，选择“问问 Pip”或“设置”。也可以将快捷方式拖到主屏幕上，方便下次使用。</string>
+</resources>

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="Meet Pip, the little Android companion in Freedive. Ask by voice or text, watch it navigate your apps and draw, and stop it whenever you like.">
+  <link rel="canonical" href="https://larrywg.github.io/freedive/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Freedive">
+  <meta property="og:url" content="https://larrywg.github.io/freedive/">
+  <meta property="og:title" content="Meet Pip, Freedive’s open-source Android agent">
+  <meta property="og:description" content="Ask Pip to navigate your apps, explain what’s on screen or draw a picture, stroke by stroke. Choose your own model.">
+  <meta property="og:image" content="https://larrywg.github.io/freedive/assets/freedive-card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="2560">
+  <meta property="og:image:height" content="1340">
+  <meta property="og:image:alt" content="Freedive for Android. Pip and the pearl cursor beside a Pixel phone showing a whale drawn among stars.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Larrywgg">
+  <meta name="twitter:title" content="Meet Pip, Freedive’s open-source Android agent">
+  <meta name="twitter:description" content="Ask Pip to navigate your apps, explain what’s on screen or draw a picture, stroke by stroke. Choose your own model.">
+  <meta name="twitter:image" content="https://larrywg.github.io/freedive/assets/freedive-card.jpg">
+  <meta name="twitter:image:alt" content="Freedive for Android. Pip and the pearl cursor beside a Pixel phone showing a whale drawn among stars.">
+  <title>Freedive · Meet Pip</title>
+  <link rel="icon" type="image/png" href="assets/pip.png">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="site.css?v=0.5.0-film3">
+  <script src="site.js?v=0.5.0-film3" defer></script>
+  <script src="ink.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#how">Skip to the demo</a>
+<svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5.8 4.7Q5.8 2 8.4 3.5L20 10.3Q22.8 12 20 13.7L8.4 20.5Q5.8 22 5.8 19.3Z" fill="currentColor"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"/></symbol>
+  <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9q2 3 0 6m3-9q4 6 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m6-6-6 6-6-6M4 17v2q0 2 2 2h12q2 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="m5 19 14-14M6 5h13v13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="replay" viewBox="0 0 24 24"><path d="M3.5 10a8.75 8.75 0 1 1 .8 6.2M3.5 4v6h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+</svg>
+<main>
+  <section class="hero ts-showcase" aria-labelledby="headline">
+    <nav class="menu" aria-label="Main">
+      <a class="brand" href="#top" rel="home">
+        <svg viewBox="0 0 42 21" aria-hidden="true"><ellipse cx="4.4" cy="7.4" rx="3.7" ry="4.5"/><ellipse cx="37.6" cy="7.4" rx="3.7" ry="4.5"/><path d="M12 10c2.8 8.5 15.2 8.5 18 0" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" fill="none"/></svg>
+        Freedive
+      </a>
+      <div class="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#questions">FAQ</a>
+        <a href="https://github.com/LarryWg/freedive">GitHub<svg class="icon"><use href="#out"/></svg></a>
+      </div>
+      <a href="#get" class="button pale nav-action">Get the app</a>
+    </nav>
+    <div class="landscape">
+      <picture>
+        <source media="(max-aspect-ratio: 9/10) and (max-width: 900px), (max-width: 640px)" srcset="assets/hero-portrait.webp">
+        <img class="valley" src="assets/hero-right.webp" alt="Pip, a fluffy white creature with a tiny smile, sitting on a hill of soft pink fur" fetchpriority="high" width="2304" height="1296">
+      </picture>
+      <button class="greet" aria-label="Say hello to Pip">
+        <span class="greeting" aria-hidden="true">Hi!</span>
+      </button>
+    </div>
+    <div class="intro">
+      <h1 class="title" id="headline">Meet Pip.</h1>
+      <p class="context">Say what you need. Pip can find its way through your Android apps, one tap at a time.</p>
+    </div>
+    <div class="action">
+      <button class="button dark film-open ts-button" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#play"/></svg> Watch the film
+      </button>
+    </div>
+  </section>
+
+  <section class="showcase wrap" id="how" aria-labelledby="how-title" data-run="emulator" data-qwen="emulator">
+    <div class="steps">
+      <h2 class="ts-title" id="how-title">Start at Home.</h2>
+      <p>Speak or type a request. Follow the pearl cursor or drag an answer anywhere.</p>
+      <div class="scenes" role="group" aria-label="Choose a phone recording">
+        <button data-scene="voice" aria-pressed="true"><span>Speak</span><span>“Open Clock, then show me the stopwatch.”</span></button>
+        <button data-scene="answer" aria-pressed="false"><span>Ask</span><span>“What is a lap time?”</span></button>
+        <button data-scene="draft" aria-pressed="false" hidden><span>Draft</span><span>“Draft an email to Jo asking to move rehearsal to Friday at six.”</span></button>
+        <button data-scene="search" aria-pressed="false"><span>Search</span><span>“Search for glass frogs.”</span></button>
+        <button data-scene="youtube" aria-pressed="false" hidden><span>YouTube</span><span>“Find sea otters on YouTube.”</span></button>
+        <button data-scene="point" aria-pressed="false"><span>Point</span><span>“Where is the timer in Clock?”</span></button>
+        <button data-scene="stop" aria-pressed="false"><span>Stop</span><span>Tap the red square to take over.</span></button>
+        <div class="scene-quote" aria-hidden="true"></div>
+      </div>
+      <div class="recording">
+        <p class="aside" id="source-note" aria-live="polite">Android emulator · GPT-6.2-Sol Ultrafast · Synthetic voice</p>
+        <div class="takes" role="group" aria-labelledby="takes-title" hidden>
+          <h3 id="takes-title">Watch in real time</h3>
+          <button aria-controls="run" aria-haspopup="dialog" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#play"/></svg>
+            <span>GPT-6.2-Sol<small></small></span>
+          </button>
+          <button aria-controls="qwen" aria-haspopup="dialog" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#play"/></svg>
+            <span>Qwen3.5-4B<small></small></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="stage">
+      <figure class="phone">
+        <video id="demo" playsinline muted preload="none" poster="assets/home.webp?v=0.5.0-film3" aria-label="Android demonstration" aria-describedby="source-note"></video>
+        <p class="video-error aside" role="status" hidden>Couldn’t load this clip. Tap to retry.</p>
+      </figure>
+      <button type="button" id="replay-scene" class="round" aria-label="Play recording">
+        <svg class="icon"><use href="#play"/></svg>
+      </button>
+      <button type="button" id="hear" class="round pale" aria-label="Play with sound">
+        <svg class="icon"><use href="#muted"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <section class="drawing wrap" id="draw" aria-labelledby="ink-title">
+    <div class="sheet">
+      <canvas id="paper" width="1024" height="1024" role="img" aria-label="A sleepy kitten drawn in curved ink strokes, with a pink heart"></canvas>
+      <img class="tip" src="assets/cursor.webp" width="640" height="640" draggable="false" alt="">
+    </div>
+    <div class="draw-words">
+      <h2 class="ts-title" id="ink-title">One stroke <br>at a time.</h2>
+      <p>Watch Pip start sketching while your model is still planning the next lines. Each stroke thickens and lifts. Tap Save when you’re happy with it.</p>
+      <div class="sketches" role="group" aria-label="Choose a recorded sketch">
+        <button aria-pressed="true" data-art="kitten" data-alt="A sleeping kitten and a pink heart">Kitten</button>
+        <button aria-pressed="false" data-art="hummingbird" data-alt="A hummingbird hovering at a flower">Hummingbird</button>
+      </div>
+      <div class="ink-player" role="group" aria-label="Replay the drawing">
+        <button class="round dark" id="play-ink" aria-label="Replay drawing"><svg class="icon"><use href="#replay"/></svg></button>
+        <input type="range" min="0" max="1000" value="1000" id="scrub" aria-label="Drawing progress">
+        <output for="scrub" id="count"></output>
+      </div>
+      <p class="aside">Drag to replay the sketch, or see Pip draw in another app.</p>
+      <button class="button dark cabin-open" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#play"/></svg> Drawing in Slate · 0:30
+      </button>
+    </div>
+  </section>
+
+  <section class="motion wrap" id="cursor" aria-labelledby="motion-title">
+    <h2 class="ts-title" id="motion-title">Follow the cursor.</h2>
+    <div class="motion-grid">
+      <div class="pad" data-mode="idle">
+        <div id="pointer" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <div class="pearl">
+            <img src="assets/cursor.webp" width="640" height="640" draggable="false" alt="">
+            <span class="pulse-mark" hidden></span>
+          </div>
+        </div>
+        <div class="mode-preview"><img src="assets/idle.webp" width="100" height="100" loading="lazy" alt=""><span>Idle</span></div>
+      </div>
+      <div class="moods" role="group" aria-label="Try a cursor state">
+        <button data-mood="idle" aria-pressed="true"><span>Idle</span><small>Move around the scene.</small></button>
+        <button data-mood="listening" aria-pressed="false"><span>Listening</span><small>Rings dance with your voice.</small></button>
+        <button data-mood="thinking" aria-pressed="false"><span>Thinking</span><small>Pip is planning the next move.</small></button>
+        <button data-mood="working" aria-pressed="false"><span>Working</span><small>The cursor travels to its target.</small></button>
+        <button data-mood="paused" aria-pressed="false"><span>Paused</span><small>Resume when you’re ready.</small></button>
+        <button data-mood="error" aria-pressed="false"><span>Stuck</span><small>Pip stops and tells you why.</small></button>
+        <button data-mood="done" aria-pressed="false"><span>Done</span><small>Check what changed.</small></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="setup wrap" aria-labelledby="model-title">
+    <div>
+      <h2 class="ts-title" id="model-title">You choose <br>what Pip sees.</h2>
+      <div class="choices" role="group" aria-label="View actual Android settings">
+        <button data-screen="models" aria-pressed="true"><strong>Choose a model</strong><span>Sign in with ChatGPT or OpenRouter, use an API key, or connect a server. On supported phones, choose Gemini Nano.</span></button>
+        <button data-screen="settings" aria-pressed="false"><strong>Set screen access</strong><span>Start with just your request. Turn on agent mode to share visible text and controls with your model. Screen images have a separate switch.</span></button>
+      </div>
+    </div>
+    <div class="phones">
+      <figure class="phone">
+        <img id="settings-shot" loading="lazy" src="assets/models.webp" width="828" height="1840" alt="Freedive’s Android model picker">
+      </figure>
+    </div>
+  </section>
+
+  <section class="proof" aria-labelledby="proof-title">
+    <h2 id="proof-title" class="ts-title">How Pip gets to 63.</h2>
+    <p>We asked “What is 7 times 9 in Calculator?” Pip checked the screen after each tap. This earlier Pixel 9 recording was edited for time.</p>
+    <button class="button dark" data-start="0" aria-haspopup="dialog">
+      <svg class="icon" aria-hidden="true"><use href="#play"/></svg> Watch all five steps
+    </button>
+    <div class="frames" role="group" aria-label="Replay from a step on the Pixel 9">
+      <button data-start="6.5" aria-haspopup="dialog">
+        <img src="assets/math-1.webp" alt="" loading="lazy" width="456" height="1024">
+        <span>Open Calculator</span>
+      </button>
+      <button data-start="9.2" aria-haspopup="dialog">
+        <img src="assets/math-2.webp?v=0.5.0-film3" alt="" loading="lazy" width="456" height="1024">
+        <span>Tap 7</span>
+      </button>
+      <button data-start="10.6" aria-haspopup="dialog">
+        <img src="assets/math-3.webp?v=0.5.0-film3" alt="" loading="lazy" width="456" height="1024">
+        <span>Tap multiply</span>
+      </button>
+      <button data-start="12.4" aria-haspopup="dialog">
+        <img src="assets/math-4.webp?v=0.5.0-film3" alt="" loading="lazy" width="456" height="1024">
+        <span>Tap 9</span>
+      </button>
+      <button data-start="13.0" aria-haspopup="dialog">
+        <img src="assets/math-5.webp" alt="" loading="lazy" width="456" height="1024">
+        <span>Check 63</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="questions" class="faq wrap" aria-labelledby="faq-title">
+    <h2 class="ts-title" id="faq-title">Good to know.</h2>
+    <div class="questions">
+      <details><summary>What do I need?</summary><p>An Android phone running Android 12 or later. Choose a model and enable Freedive in Android Accessibility so Pip can navigate. Turn on agent mode for tasks that take more than one step.</p></details>
+      <details id="run-info" hidden><summary>How were the demos recorded?</summary><p>The 36-second film shows model selection and stopping on a Pixel 9. The other scenes and the separate Slate sketch use an Android emulator. We trimmed waits and kept the drawing at its original speed. The two 1× comparisons keep every wait and replay the same spoken command in a new voice. We used signed-in Codex for GPT and llama.cpp on a Mac for Qwen. <a href="https://github.com/LarryWg/freedive/blob/main/docs/device-testing.md"><u>See the setup</u></a>.</p></details>
+      <details><summary>What does Live mode share?</summary><p>With a compatible Realtime model, Pip can share screen changes and partial transcripts while you speak. Screenshots have a separate switch. A GPT-Live call uses a separate Android prompt to share your full screen and microphone, even with screenshots off. Tap Stop to disconnect. Set up <a href="https://github.com/LarryWg/freedive/blob/main/docs/custom-models.md#live-sessions"><u>GPT-Live calls</u></a> or <a href="https://github.com/LarryWg/freedive/blob/main/docs/custom-models.md#live-mode"><u>Realtime</u></a>.</p></details>
+      <details><summary>Can Pip write an email?</summary><p>Yes. Pip writes a subject and a message. Copy the draft or open it in your mail app. You choose the recipients and send it yourself. Type your request to keep the screen private. When you speak in Live mode, the model can receive screen updates before Pip recognizes a draft request.</p></details>
+      <details><summary>How fast is Pip?</summary><p>We asked Pip to open Clock and show the stopwatch from Home. On an Android 15 emulator, Pip verified the tab 2.8 to 5 seconds after the final transcript in four GPT runs. One Qwen run took 1.25 seconds. Qwen ran locally on a Mac and started processing partial speech. GPT used a remote service through Codex. Your setup affects the timing. <a href="https://github.com/LarryWg/freedive/blob/main/docs/device-testing.md#live-sessions-in-050"><u>See the setup and times</u></a>.</p></details>
+      <details><summary>What gets shared?</summary><p>When you use a model, it receives your request. When a task needs your screen, Agent mode can share visible controls, app names and recent steps. They can contain private information. On Android 14 or later you can opt in to images of the active window with compatible models.</p></details>
+      <details><summary>Can I stop a task?</summary><p>Yes. Tap the red square on Pip. You can also pause while Pip is planning or previewing a step. Pip asks before edits and leaves sensitive actions such as signing in or making a payment to you.</p></details>
+      <details><summary>Does Pip work in every app?</summary><p>Some screens keep their controls private, and models can make mistakes. Pip may ask you to take over. Your phone’s speech service also needs to support your chosen language for voice input.</p></details>
+      <details><summary>Is Freedive free?</summary><p>Freedive is open source. Your chosen model provider may require a plan or charge for requests. A task can take several requests.</p></details>
+    </div>
+  </section>
+
+  <section class="get" id="get" aria-labelledby="get-title">
+    <picture>
+      <source media="(max-width: 660px)" srcset="assets/product-portrait.webp">
+      <img loading="lazy" src="assets/product.webp" alt="Pip beside the Freedive app on Android" width="2560" height="1440">
+    </picture>
+    <div>
+      <h2 class="ts-title" id="get-title">Take Pip with you.</h2>
+      <a class="button dark" href="https://github.com/LarryWg/freedive/releases/latest/download/Freedive-Control.apk"><svg class="icon"><use href="#down"/></svg>Download APK</a>
+      <p>Android 12 and up · <a href="https://github.com/LarryWg/freedive/releases/latest">Release notes</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="brand" href="#top">Freedive</a>
+  <a href="https://github.com/naklecha/caramel-2">Demo voice by Cloudy’s Caramel-2</a>
+  <a href="https://github.com/LarryWg/freedive">Source on GitHub <svg class="icon"><use href="#out"/></svg></a>
+</footer>
+<dialog id="film" aria-label="Meet Pip, filmed on a Pixel 9 and an Android emulator">
+  <button class="round pale dismiss" aria-label="Close film" autofocus>×</button>
+  <video controls playsinline preload="none" aria-label="Freedive launch film"
+         src="assets/freedive.mp4?v=0.5.0-film3" poster="assets/film-poster.webp">
+    <track kind="captions" label="English" srclang="en" src="assets/freedive.vtt?v=0.5.0-film3">
+  </video>
+</dialog>
+<dialog class="take" id="run" aria-labelledby="run-model" aria-describedby="run-label">
+  <div class="run-title">
+    <p><strong id="run-model">GPT-6.2-Sol Ultrafast</strong><span id="run-label"><span class="device"></span> · 1× · Revoiced command</span></p>
+    <button class="round pale dismiss" aria-label="Close recording" autofocus>×</button>
+  </div>
+  <video controls playsinline preload="none" aria-label="Pip using GPT-6.2-Sol Ultrafast through Codex signed in with ChatGPT"></video>
+  <div class="chapters" role="group" aria-label="Play from a chapter" hidden></div>
+</dialog>
+<dialog class="take" id="qwen" aria-labelledby="qwen-model" aria-describedby="qwen-label">
+  <div class="run-title">
+    <p><strong id="qwen-model">Qwen3.5-4B</strong><span id="qwen-label"><span class="device"></span> · 1× · Revoiced command</span></p>
+    <button class="round pale dismiss" aria-label="Close recording" autofocus>×</button>
+  </div>
+  <video controls playsinline preload="none" aria-label="Pip using Qwen3.5-4B through llama.cpp on a Mac"></video>
+  <div class="chapters" role="group" aria-label="Play from a chapter" hidden></div>
+</dialog>
+<dialog id="math" aria-label="Pixel 9 Calculator recording, edited for time">
+  <button class="round pale dismiss" aria-label="Close recording" autofocus>×</button>
+  <video controls playsinline muted preload="none" src="assets/math.mp4?v=0.5.0-film3" aria-label="Pip opens Calculator, taps seven, multiply and nine, then checks that the result is 63"></video>
+</dialog>
+<dialog id="cabin" aria-label="Drawing in Slate on an Android emulator">
+  <button class="round pale dismiss" aria-label="Close sketch film" autofocus>×</button>
+  <video controls playsinline preload="none" src="assets/26-strokes.mp4" aria-label="Pip opens Slate and asks once before drawing a cabin. The sketchpad recorded all 26 strokes on an Android emulator.">
+    <track kind="captions" label="English" srclang="en" src="assets/26-strokes.vtt">
+  </video>
+</dialog>
+</body>
+</html>

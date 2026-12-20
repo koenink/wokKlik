@@ -1,0 +1,15 @@
+<resources>
+    <color name="pip_night">#222136</color>
+    <color name="pip_night_surface">#37364F</color>
+    <color name="pip_night_accent">#C6B9FF</color>
+    <color name="pip_night_muted">#CFCDDF</color>
+    <color name="pip_night_stroke">#575474</color>
+    <color name="pip_night_rose">#FFB3AF</color>
+    <style name="Freedive" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pip_night</item>
+        <item name="android:statusBarColor">@color/pip_night</item>
+        <item name="android:navigationBarColor">@color/pip_night</item>
+        <item name="android:colorAccent">@color/pip_night_accent</item>
+        <item name="android:fontFamily">@font/pip_sans</item>
+    </style>
+</resources>

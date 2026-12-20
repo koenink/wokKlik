@@ -1,0 +1,5 @@
+<resources>
+    <item type="id" name="guide_move" />
+    <string name="guide_move_top">Move guide to top</string>
+    <string name="guide_move_bottom">Move guide to bottom</string>
+</resources>

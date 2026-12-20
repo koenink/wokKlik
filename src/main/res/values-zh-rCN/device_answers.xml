@@ -1,0 +1,10 @@
+<resources>
+    <string name="device_battery">剩余电量 %1$d%%。</string>
+    <string name="device_charging">正在充电。</string>
+    <string name="device_charged">电池已充满。</string>
+    <string name="device_not_charging">当前未充电。</string>
+    <string name="device_storage">内部存储空间还剩 %1$s。</string>
+    <string name="device_uptime">已开机 %1$s。</string>
+    <string name="device_android">安卓版本 %1$s</string>
+    <string name="device_unavailable">暂时无法获取此信息。</string>
+</resources>

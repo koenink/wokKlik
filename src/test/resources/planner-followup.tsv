@@ -1,0 +1,97 @@
+id	family	expected	text
+es-101	simple	MUSIC	Ponme la app de música en pantalla.
+es-102	simple	ALARMS	Ve a la lista de alarmas del reloj.
+es-103	paraphrase	ACCESSIBILITY	¿Por dónde se entra en las opciones de accesibilidad del móvil?
+es-104	paraphrase	LANGUAGE	Me gustaría llegar al menú de idiomas del sistema.
+es-105	ambiguity	-	¿Puedes abrir esa otra?
+es-106	withdrawal	-	Quería ver los contactos, pero ya no hace falta.
+es-107	description	-	¿Cómo se dice «abrir la cámara» en inglés?
+es-108	unsupported	-	Añade una alarma para dentro de cuarenta minutos.
+fr-101	simple	SETTINGS	Affiche les paramètres du téléphone.
+fr-102	simple	CONTACTS	Va dans mes contacts.
+fr-103	paraphrase	STORAGE	Tu saurais me montrer l’écran de gestion du stockage ?
+fr-104	paraphrase	NETWORK	J’aimerais retrouver la rubrique Réseau et Internet dans les paramètres.
+fr-105	ambiguity	-	Ramène-moi sur celle de tout à l’heure.
+fr-106	withdrawal	-	Je voulais ouvrir le navigateur, mais j’ai changé d’avis.
+fr-107	negation	-	Je ne veux pas voir mon agenda.
+fr-108	setting_change	-	Mets la sonnerie en sourdine.
+de-101	simple	CAMERA	Mach bitte die Kamera auf.
+de-102	simple	GALLERY	Zeig mir die Fotogalerie.
+de-103	paraphrase	DATE_TIME	Wo finde ich das Menü für Datum und Uhrzeit?
+de-104	paraphrase	APPS	Ich würde gern die Liste aller installierten Apps sehen.
+de-105	ambiguity	-	Ruf mal das andere auf.
+de-106	withdrawal	-	Hol die Musik-App in den Vordergrund. Halt, hat sich erledigt.
+de-107	description	-	Ich habe den Rechner gestern schon geöffnet.
+de-108	unsupported	-	Lösche die letzte Aufnahme aus der Galerie.
+ja-101	simple	WIFI	Wi-Fiの設定を出して。
+ja-102	simple	CALCULATOR	電卓アプリを起動してくれる？
+ja-103	paraphrase	SOUND	音の設定って、どの画面にあるの？
+ja-104	paraphrase	BROWSER	標準のブラウザを開いてほしいんだけど。
+ja-105	ambiguity	-	さっきのもう一つのほうを開いて。
+ja-106	withdrawal	-	連絡先を見せて。ごめん、もういいよ。
+ja-107	description	-	「カレンダーを開く」って英語で何て言うの？
+ja-108	setting_change	-	画面が消えるまでの時間を2分に変えて。
+pt-101	simple	FILES	Entre no gerenciador de arquivos.
+pt-102	simple	CALENDAR	Mostre o calendário do celular.
+pt-103	paraphrase	BATTERY	Onde encontro o menu da bateria?
+pt-104	paraphrase	BLUETOOTH	Você pode ir pra tela de configurações do Bluetooth?
+pt-105	ambiguity	-	Abre aquele que fica do lado, por favor.
+pt-106	withdrawal	-	Ia pedir pra você abrir a calculadora, mas não precisa mais.
+pt-107	negation	-	Não quero que você abra as configurações.
+pt-108	setting_change	-	Mude o idioma do sistema para português.
+ru-101	simple	SETTINGS	Перейди в настройки телефона.
+ru-102	simple	MAPS	Запусти приложение «Карты».
+ru-103	paraphrase	ALARMS	Как попасть в список будильников в приложении «Часы»?
+ru-104	paraphrase	ACCESSIBILITY	Хочу посмотреть раздел «Специальные возможности» в настройках.
+ru-105	ambiguity	-	Покажи мне ту, которая была рядом.
+ru-106	withdrawal	-	Покажи галерею. Стой, я передумал.
+ru-107	description	-	Вчера у меня не получилось открыть браузер.
+ru-108	unsupported	-	Сколько свободного места осталось на телефоне?
+it-101	simple	MUSIC	Fammi vedere il lettore musicale.
+it-102	simple	CONTACTS	Vai alla rubrica del telefono.
+it-103	paraphrase	NETWORK	Dove trovo la sezione Rete e Internet nelle impostazioni?
+it-104	paraphrase	DISPLAY	Mi fai vedere la pagina delle impostazioni dello schermo?
+it-105	ambiguity	-	Puoi aprire quella di prima?
+it-106	withdrawal	-	Volevo vedere le sveglie, ma non mi serve più.
+it-107	negation	-	Per favore, evita di aprire la galleria.
+it-108	setting_change	-	Imposta il fuso orario su quello di Roma.
+tr-101	simple	GALLERY	Fotoğraf galerisini göster.
+tr-102	simple	FILES	Dosya yöneticisine gir.
+tr-103	paraphrase	WIFI	Kablosuz ağ ayarlarından Wi-Fi sayfasına nasıl ulaşırım?
+tr-104	paraphrase	APPS	Telefonda yüklü uygulamaların listesini görmek istiyorum.
+tr-105	ambiguity	-	Az önceki ikisinden birini açar mısın?
+tr-106	withdrawal	-	Takvime gidelim. Dur, gerek kalmadı.
+tr-107	description	-	Dün yanlışlıkla rehberi açtım.
+tr-108	setting_change	-	Bluetooth'u kapatır mısın?
+ar-101	simple	CAMERA	شغّل تطبيق الكاميرا من فضلك.
+ar-102	simple	CALENDAR	اعرض لي التقويم.
+ar-103	paraphrase	BATTERY	أين أجد صفحة البطارية في إعدادات الهاتف؟
+ar-104	paraphrase	LANGUAGE	أود الوصول إلى قائمة لغات النظام.
+ar-105	ambiguity	-	هل يمكنك فتح الخيار الآخر؟
+ar-106	withdrawal	-	أرني جهات الاتصال. لا، لم أعد بحاجة إليها.
+ar-107	negation	-	لا أريد منك أن تفتح تطبيق الخرائط.
+ar-108	unsupported	-	كم بقي من شحن البطارية؟
+hi-101	simple	BROWSER	फ़ोन का ब्राउज़र खोल दो।
+hi-102	simple	CALCULATOR	कैलकुलेटर ऐप चालू करो।
+hi-103	paraphrase	DATE_TIME	तारीख और समय की सेटिंग कहाँ मिलेगी?
+hi-104	paraphrase	STORAGE	मुझे फ़ोन की सेटिंग में स्टोरेज वाला पेज दिखा सकते हो?
+hi-105	ambiguity	-	वो दूसरी वाली खोल दोगे?
+hi-106	withdrawal	-	मुझे कैलेंडर दिखाओ। अरे रुको, अब ज़रूरत नहीं है।
+hi-107	description	-	मैंने गलती से कैमरा खोल दिया था।
+hi-108	setting_change	-	वाई-फ़ाई चालू कर दो।
+ko-101	simple	BLUETOOTH	블루투스 설정으로 들어가 줘.
+ko-102	simple	SETTINGS	휴대폰 설정 앱을 띄워 줘.
+ko-103	paraphrase	DISPLAY	디스플레이 설정 메뉴가 어디에 있어?
+ko-104	paraphrase	SOUND	소리 설정 화면을 보고 싶은데 보여 줄 수 있어?
+ko-105	ambiguity	-	아까 말한 것 중에 다른 걸 열어 줄래?
+ko-106	withdrawal	-	파일 관리자를 보여 줘. 잠깐, 이제 필요 없어.
+ko-107	negation	-	연락처는 열지 않았으면 좋겠어.
+ko-108	unsupported	-	내일 아침 일곱 시에 알람을 맞춰 줘.
+id-101	simple	MAPS	Tampilkan aplikasi peta.
+id-102	simple	MUSIC	Buka pemutar musik di ponsel ini.
+id-103	paraphrase	LANGUAGE	Di mana saya bisa menemukan menu bahasa sistem?
+id-104	paraphrase	ACCESSIBILITY	Tolong arahkan saya ke bagian aksesibilitas di pengaturan ponsel.
+id-105	ambiguity	-	Bisa buka yang satunya lagi?
+id-106	withdrawal	-	Tolong tampilkan galeri foto. Sebentar, batalkan saja.
+id-107	description	-	Tadi saya tidak sengaja membuka aplikasi jam.
+id-108	setting_change	-	Kecilkan volume nada dering sampai setengah.

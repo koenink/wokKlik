@@ -1,0 +1,17 @@
+<resources>
+    <string name="voice_language">语音语言</string>
+    <string name="voice_choice">语音 · %1$s</string>
+    <string name="voice_default">跟随系统</string>
+    <string name="voice_available">检测到本地语音引擎。可用语言包取决于设备。</string>
+    <string name="voice_absent">没有本地语音引擎，请输入指令。</string>
+    <string name="language_changed">已设置语言。点按“说话”试用语音识别。</string>
+    <string name="voice_more">更多语言</string>
+    <string name="voice_loading">正在检查语音语言…</string>
+    <string name="voice_installed">已安装的语音语言</string>
+    <string name="voice_unverified">以下是系统语言，语音支持取决于设备。</string>
+    <string name="voice_no_packs">未检测到语音包，仍可输入指令。</string>
+    <string name="voice_code_hint">语言名称或代码，如 fr-CA</string>
+    <string name="voice_no_match">未找到匹配项，可输入语言代码。</string>
+    <string name="voice_use_code">使用代码</string>
+    <string name="voice_code_error">请选择语言或输入语言代码，如 fr-CA。</string>
+</resources>

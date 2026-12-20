@@ -1,0 +1,12 @@
+<resources>
+    <string name="phrases">我的短语</string>
+    <string name="phrase_hint">用任意语言输入短语</string>
+    <string name="phrase_destination">选择目标</string>
+    <string name="phrase_help">短语仅保存在此设备上。在主页按原样输入或说出短语，确认后即可打开对应的应用或设置页面。请勿填写隐私信息。</string>
+    <string name="phrase_save">保存</string>
+    <string name="phrase_saved">已保存。使用时请保持拼写和标点一致。</string>
+    <string name="phrase_invalid">请换用不超过 96 个字符的新短语。使用文字和空格，避开内置命令和已保存的短语。</string>
+    <string name="phrase_inactive">不可用</string>
+    <string name="phrase_remove">移除</string>
+    <string name="phrase_forget">移除“%1$s”</string>
+</resources>

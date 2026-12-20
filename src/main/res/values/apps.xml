@@ -1,0 +1,18 @@
+<resources>
+    <item type="id" name="apps" />
+    <item type="id" name="app_query" />
+    <item type="id" name="app_row" />
+    <string name="apps">My apps</string>
+    <string name="app_search">Find apps</string>
+    <string name="app_lookup">Look up “%1$s”</string>
+    <string name="app_lookup_help">Check for an exact app name on this device?</string>
+    <string name="app_help">Search by app or package name. Names stay on this device. Confirm to open an app.</string>
+    <string name="app_empty">No matches. Try another name.</string>
+    <string name="app_duplicate">Duplicate name · %1$s</string>
+    <string name="launch_app">Launch app %1$s</string>
+    <string name="app_question">Open “%1$s”?\n%2$s</string>
+    <string name="app_checking">Checking apps on this device…</string>
+    <string name="app_missing">No matching app is available on this device.</string>
+    <string name="app_changed">The app changed or is unavailable. Preview again.</string>
+    <string name="app_ambiguous">Multiple apps have this name. Open the app from your launcher.</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="circle_tide">圈出 Tide</string>
+    <string name="point_reef">指向 Reef</string>
+    <string name="underline_tide">给 Tide 画下划线</string>
+    <string name="draw_wave">画一道波浪</string>
+    <string name="draw_star">画星星</string>
+    <string name="draw_heart">画爱心</string>
+    <string name="practice_ink">练习卡片上的标记</string>
+    <string name="practice_hint">试试“%1$s”，或点按“停止”清除标记。</string>
+    <string name="practice_clipped">请让整张卡片显示在屏幕上，然后重试。</string>
+    <string name="practice_cleared">标记已清除。点按“预览”即可重新绘制。</string>
+</resources>

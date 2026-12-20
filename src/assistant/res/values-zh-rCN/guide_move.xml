@@ -1,0 +1,4 @@
+<resources>
+    <string name="guide_move_top">将引导面板移到顶部</string>
+    <string name="guide_move_bottom">将引导面板移到底部</string>
+</resources>

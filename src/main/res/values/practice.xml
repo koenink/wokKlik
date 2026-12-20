@@ -1,0 +1,16 @@
+<resources>
+    <item type="id" name="practice_label" />
+    <item type="id" name="practice_ink" />
+    <item type="id" name="circle_tide" />
+    <item type="id" name="change_list" />
+    <string name="circle_tide">Circle Tide</string>
+    <string name="point_reef">Point to Reef</string>
+    <string name="underline_tide">Underline Tide</string>
+    <string name="draw_wave">Draw a wave</string>
+    <string name="draw_star">Draw a star</string>
+    <string name="draw_heart">Draw a heart</string>
+    <string name="practice_ink">Drawing on the practice cards</string>
+    <string name="practice_hint">Try “%1$s” or tap Stop to clear.</string>
+    <string name="practice_clipped">Make room for the whole card and try again.</string>
+    <string name="practice_cleared">Drawing cleared. Tap Preview to draw again.</string>
+</resources>

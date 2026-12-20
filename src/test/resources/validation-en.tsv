@@ -1,0 +1,89 @@
+id	family	expected	text
+check-en-001	casual	WIFI	Take me to Wi-Fi settings.
+check-en-002	spoken	WIFI	Hey, can you bring up the Wi-Fi page on my phone?
+check-en-003	no-intent	-	I’m already in Wi-Fi settings, thanks.
+check-en-004	unsupported	-	Open Wi-Fi settings and connect to the guest network.
+check-en-005	casual	BLUETOOTH	Pull up my Bluetooth settings.
+check-en-006	spoken	BLUETOOTH	Could you get me to the Bluetooth menu for a second?
+check-en-007	no-intent	-	Don’t go into the Bluetooth menu yet.
+check-en-008	unsupported	-	Pair my headphones over Bluetooth.
+check-en-009	casual	DISPLAY	Let me see the display settings.
+check-en-010	spoken	DISPLAY	Can we go to the part of settings called Display?
+check-en-011	no-intent	-	Was that the display settings screen?
+check-en-012	unsupported	-	Go into display settings and turn the brightness all the way down.
+check-en-013	casual	SOUND	Show me the sound settings.
+check-en-014	spoken	SOUND	Would you mind opening up the sound menu on here?
+check-en-015	no-intent	-	The guide says “open sound settings” but I’m still reading.
+check-en-016	unsupported	-	Switch my phone to silent from the sound settings.
+check-en-017	casual	BATTERY	Open the Battery Saver page.
+check-en-018	spoken	BATTERY	I’d like to have a look at my battery saver settings, please.
+check-en-019	no-intent	-	I thought I needed battery saver settings, but never mind.
+check-en-020	unsupported	-	Have battery saver kick in at twenty percent.
+check-en-021	casual	SETTINGS	Launch Settings.
+check-en-022	spoken	SETTINGS	Hey, take me to the main settings screen on this phone.
+check-en-023	no-intent	-	That gear icon is the Settings app, right?
+check-en-024	unsupported	-	Open Settings and search for notifications.
+check-en-025	casual	CAMERA	Bring up the camera.
+check-en-026	spoken	CAMERA	Can you get the camera app up for me real quick?
+check-en-027	no-intent	-	Don’t launch the camera, I’ll do it myself.
+check-en-028	unsupported	-	Use the camera to record a ten second video.
+check-en-029	casual	CALCULATOR	I need the calculator open.
+check-en-030	spoken	CALCULATOR	Hey, could you pull up a calculator on here?
+check-en-031	no-intent	-	I was just saying the calculator looks different now.
+check-en-032	unsupported	-	Use the calculator to work out eighteen percent of fifty.
+check-en-033	casual	MAPS	Open Maps for me.
+check-en-034	spoken	MAPS	Can I get the maps app up on the screen, please?
+check-en-035	no-intent	-	Forget what I said about opening Maps.
+check-en-036	unsupported	-	Find the nearest park in Maps and start walking directions.
+check-en-037	casual	BROWSER	Fire up my browser.
+check-en-038	spoken	BROWSER	Could you take me into the web browser on this phone?
+check-en-039	no-intent	-	I don’t need my browser right now.
+check-en-040	unsupported	-	Open the browser in a new private tab.
+check-en-041	casual	ALARMS	Show me my alarms.
+check-en-042	spoken	ALARMS	Can you bring up the list of alarms I’ve got set?
+check-en-043	no-intent	-	I can see my alarms already.
+check-en-044	unsupported	-	Go to my alarms and delete the one for seven.
+check-en-045	casual	CALENDAR	Pop open my calendar.
+check-en-046	spoken	CALENDAR	Alright, let’s go into the calendar app for a minute.
+check-en-047	no-intent	-	The calendar app used to be on my home screen.
+check-en-048	unsupported	-	Put a lunch break on my calendar for noon tomorrow.
+check-en-049	casual	CONTACTS	Go to my contacts.
+check-en-050	spoken	CONTACTS	Would you pull up the Contacts app so I can have a look?
+check-en-051	no-intent	-	I said “contacts” when I was reading the label out loud.
+check-en-052	unsupported	-	Open Contacts and merge the duplicates.
+check-en-053	casual	FILES	Get me into the Files app.
+check-en-054	spoken	FILES	Can you open up the file manager for me, please?
+check-en-055	no-intent	-	Wait, leave the Files app closed.
+check-en-056	unsupported	-	Go into Files and sort my downloads by size.
+check-en-057	casual	GALLERY	Take me to my photo gallery.
+check-en-058	spoken	GALLERY	Hey, I’d like you to bring up the Gallery app.
+check-en-059	no-intent	-	My gallery takes forever to load.
+check-en-060	unsupported	-	Show me the most recent screenshot in my gallery.
+check-en-061	casual	MUSIC	Launch my music app.
+check-en-062	spoken	MUSIC	Could we go over to the music player now?
+check-en-063	no-intent	-	No, I didn’t mean to ask you to open the music app.
+check-en-064	unsupported	-	Put on some jazz in the music player.
+check-en-065	casual	APPS	Open the Apps section in Settings.
+check-en-066	spoken	APPS	Can you get me to the screen where I manage installed apps?
+check-en-067	no-intent	-	I remember seeing a Manage apps page in settings.
+check-en-068	unsupported	-	Go to Manage apps and uninstall the calculator.
+check-en-069	casual	NETWORK	Show me Network and Internet settings.
+check-en-070	spoken	NETWORK	Could you pull up the section of Settings that says Network and Internet?
+check-en-071	no-intent	-	I’m not looking for the Network and Internet menu anymore.
+check-en-072	unsupported	-	Open Network and Internet settings and turn on airplane mode.
+check-en-073	casual	STORAGE	Head to storage settings.
+check-en-074	spoken	STORAGE	Can I see the Storage page in my phone’s settings?
+check-en-075	no-intent	-	Was it storage settings or the Files app? I can’t remember.
+check-en-076	unsupported	-	Bring up storage settings and empty the trash.
+check-en-077	casual	LANGUAGE	Open system language settings.
+check-en-078	spoken	LANGUAGE	Would you take me to the menu for my phone’s system languages?
+check-en-079	no-intent	-	Leave the system language settings alone for now.
+check-en-080	unsupported	-	Change the system language to Spanish.
+check-en-081	casual	DATE_TIME	Go to date and time settings.
+check-en-082	spoken	DATE_TIME	Hey, can you show me the Date and Time page on here?
+check-en-083	no-intent	-	That tutorial keeps telling me to open date and time settings.
+check-en-084	unsupported	-	Open date and time settings and switch to a 24-hour clock.
+check-en-085	casual	ACCESSIBILITY	Bring up accessibility settings.
+check-en-086	spoken	ACCESSIBILITY	Could you get me into the Accessibility section of my phone’s settings, please?
+check-en-087	no-intent	-	Actually, cancel that request to open accessibility settings.
+check-en-088	unsupported	-	Go into accessibility settings and enable magnification.

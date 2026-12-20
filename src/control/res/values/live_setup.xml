@@ -1,0 +1,29 @@
+<resources>
+    <item type="id" name="live_sessions" />
+    <item type="id" name="live_action" />
+    <item type="id" name="live_notice" />
+    <item type="id" name="live_problem" />
+    <item type="id" name="live_joyride" />
+    <string name="live_sessions">Live sessions</string>
+    <string name="live_sessions_detail">GPT-Live in Pip or Skydive via Joyride</string>
+    <string name="live_native">GPT-Live 1.2</string>
+    <string name="live_disclosure">With your approval, Pip shares your entire screen and mic with OpenAI for up to 10 minutes. This includes other apps and notifications, even with Share screenshots off.</string>
+    <string name="live_billing">OpenAI bills calls and actions separately from ChatGPT. Tap Stop on Pip to end sharing.</string>
+    <string name="live_planner_hint">Choose an OpenAI chat model for actions. You’ll need an API key with GPT-Live access.</string>
+    <string name="live_choose_planner">Choose an OpenAI model</string>
+    <string name="live_needs_agent">Enable Agent mode in Settings so Pip can read and use controls across apps.</string>
+    <string name="live_needs_access">Enable Freedive Control in Accessibility to let Pip act.</string>
+    <string name="live_ready">Pip uses %1$s for actions across apps.</string>
+    <string name="live_running">Live session in progress</string>
+    <string name="live_needs_mic">Allow microphone access to start a session.</string>
+    <string name="live_open_settings">Open app info</string>
+    <string name="live_start">Share entire screen and mic</string>
+    <string name="live_end">End live session</string>
+    <string name="live_cancelled">Screen sharing cancelled. No session started.</string>
+    <string name="live_cannot_start">Couldn’t start sharing. Check your model and permissions, then try again.</string>
+    <string name="live_joyride">Skydive via Joyride</string>
+    <string name="live_joyride_detail">Joyride is an experimental third-party app. Sign in there with a ChatGPT account that has Skydive access. Joyride manages screen and mic sharing.</string>
+    <string name="live_joyride_open">Open Joyride</string>
+    <string name="live_joyride_github">View Joyride on GitHub</string>
+    <string name="live_joyride_error">Couldn’t open Joyride or its website.</string>
+</resources>

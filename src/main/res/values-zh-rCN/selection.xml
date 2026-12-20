@@ -1,0 +1,6 @@
+<resources>
+    <string name="selection_action">Freedive 计算</string>
+    <string name="selection_note">仅在本机处理，选中的原文保持不变。</string>
+    <string name="selection_unsupported">请选择算式、单位换算或跨时区会议时间</string>
+    <string name="selection_examples">试试“18 × 4”、“5英里转公里”或“北京时间 09:00 是温哥华几点？”。</string>
+</resources>

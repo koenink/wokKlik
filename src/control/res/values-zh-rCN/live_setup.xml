@@ -1,0 +1,24 @@
+<resources>
+    <string name="live_sessions">实时会话</string>
+    <string name="live_sessions_detail">在 Pip 中使用 GPT-Live，或通过 Joyride 使用 Skydive</string>
+    <string name="live_native">GPT-Live 1.2</string>
+    <string name="live_disclosure">经你同意，Pip 会将整个屏幕和麦克风音频共享给 OpenAI，最长 10 分钟。其他应用和通知也会出现在画面中，即使你关闭了“分享截屏”。</string>
+    <string name="live_billing">实时会话和操作的费用由 OpenAI 在 ChatGPT 套餐之外另行收取。点按 Pip 上的停止按钮可结束共享。会话在 10 分钟后自动结束。</string>
+    <string name="live_planner_hint">请使用 OpenAI API 密钥，选择普通聊天模型来执行操作。Pip 会使用 GPT-Live 处理实时音视频。</string>
+    <string name="live_choose_planner">选择 OpenAI 模型</string>
+    <string name="live_needs_agent">请在设置中开启智能体模式，让 Pip 读取和使用各应用中的控件。</string>
+    <string name="live_needs_access">请在无障碍设置中启用 Freedive 控制，以便 Pip 执行操作。</string>
+    <string name="live_ready">Pip 会使用 %1$s 执行跨应用操作。</string>
+    <string name="live_running">实时会话进行中</string>
+    <string name="live_needs_mic">请允许使用麦克风以开始会话。</string>
+    <string name="live_open_settings">打开应用信息</string>
+    <string name="live_start">共享整个屏幕和麦克风</string>
+    <string name="live_end">结束实时会话</string>
+    <string name="live_cancelled">已取消屏幕共享，未启动会话。</string>
+    <string name="live_cannot_start">无法开始共享，请检查模型和权限后重试。</string>
+    <string name="live_joyride">通过 Joyride 使用 Skydive</string>
+    <string name="live_joyride_detail">Joyride 是一款实验性第三方应用。请在该应用内使用有权访问 Skydive 的 ChatGPT 账号登录。屏幕和麦克风共享由 Joyride 管理。</string>
+    <string name="live_joyride_open">打开 Joyride</string>
+    <string name="live_joyride_github">在 GitHub 上查看 Joyride</string>
+    <string name="live_joyride_error">无法打开 Joyride 或其网站。</string>
+</resources>

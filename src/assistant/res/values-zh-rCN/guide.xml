@@ -1,0 +1,28 @@
+<resources>
+    <string name="guide_short_filter">筛选</string>
+    <string name="guide_short_prompt">提问</string>
+    <string name="guide_search_hint">搜索在哪里？</string>
+    <string name="guide_match">已匹配。点按“查找”核对。</string>
+    <string name="guide_review">在 Freedive 中预览“%1$s”。</string>
+    <string name="guide_suggestion">你是想“%1$s”吗？</string>
+    <string name="guide_review_app">在 Freedive 中查找应用“%1$s”。</string>
+    <string name="guide_review_timer">在 Freedive 中预览 %1$s 倒计时。</string>
+    <string name="guide_review_place">在 Freedive 中预览“在地图上搜索%1$s”。</string>
+    <string name="guide_review_date">在 Freedive 中预览“打开日历 %1$s”。</string>
+    <string name="guide_review_failed">无法打开预览。请在 Freedive 中重试。</string>
+    <string name="guide_labels">屏幕文字</string>
+    <string name="guide_back">返回</string>
+    <string name="guide_filter">筛选屏幕上的文字</string>
+    <string name="guide_choices">点按文字只会标出位置，不会打开任何内容。</string>
+    <string name="guide_previous">上一页文字</string>
+    <string name="guide_next">下一页文字</string>
+    <string name="guide_page_range">第 %1$d 至 %2$d 项，共 %3$d 项。%4$s</string>
+    <string name="guide_last_label">第 %1$d 项，共 %1$d 项。%2$s</string>
+    <string name="guide_page_hint">点按可标出位置。</string>
+    <string name="guide_choices_empty">没有匹配的文字。试试更短的关键词。</string>
+    <string name="guide_choose_exact">点按一项，或输入完整名称。</string>
+    <string name="guide_ambiguous">有多个匹配项，请选择其他文字。</string>
+    <string name="guide_count">%1$s × %2$d</string>
+    <string name="guide_highlight">已标出文字的位置</string>
+    <string name="guide_annotation">屏幕标注</string>
+</resources>

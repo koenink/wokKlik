@@ -1,0 +1,4 @@
+<resources>
+    <string name="suggestion">预览“%1$s”</string>
+    <string name="suggestion_help">你是想执行这条指令吗？</string>
+</resources>

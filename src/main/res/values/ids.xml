@@ -1,0 +1,11 @@
+<resources>
+    <item type="id" name="command" />
+    <item type="id" name="preview" />
+    <item type="id" name="confirm" />
+    <item type="id" name="stop" />
+    <item type="id" name="pinned_stop" />
+    <item type="id" name="status" />
+    <item type="id" name="detail" />
+    <item type="id" name="quick_run" />
+    <item type="id" name="control_setup" />
+</resources>

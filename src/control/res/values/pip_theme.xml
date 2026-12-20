@@ -1,0 +1,26 @@
+<resources>
+    <color name="pip_paper">#FCFAF7</color>
+    <color name="pip_iris">#6350CC</color>
+    <color name="pip_subtle">#646276</color>
+    <color name="pip_mist">#EFEDFC</color>
+    <color name="pip_stroke">#E7E4EC</color>
+    <color name="pip_blue">#ABC9F2</color>
+    <style name="PipTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pip_paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">@color/pip_iris</item>
+        <item name="android:colorPrimary">@color/pip_night</item>
+        <item name="android:fontFamily">@font/pip_sans</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <item type="id" name="pip_settings" />
+    <item type="id" name="pip_mic" />
+    <item type="id" name="pip_follow_up_voice" />
+    <item type="id" name="pip_tools" />
+    <item type="id" name="agent_screen_access" />
+    <item type="id" name="agent_vision" />
+    <item type="id" name="model_options" />
+</resources>

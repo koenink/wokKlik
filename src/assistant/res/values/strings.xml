@@ -1,0 +1,19 @@
+<resources>
+    <string name="edit">Edit</string>
+    <string name="app_name">Freedive Assist</string>
+    <string name="initial_hint">Type or say “18 times 4” or “Open camera”.</string>
+    <string name="guide_ready">Freedive · Ready</string>
+    <string name="guide_intro">Freedive · Try “Circle Apps” or “Draw a wave”.</string>
+    <string name="guide_empty">No readable labels. Check screen context or try another app.</string>
+    <string name="guide_context_off">Screen context is off. Try math or conversions.</string>
+    <string name="guide_local_hint">18 times 4</string>
+    <string name="voice_disabled">Enable Speak in Freedive first, or type here.</string>
+    <string name="guide_help">Try “Where is Search?”, “5 miles to km”, “Open Camera” or “Timer 5 min”.</string>
+    <string name="guide_missing">No exact match in this snapshot.</string>
+    <string name="guide_duplicate">Multiple matches.</string>
+    <string name="guide_found">Found in the snapshot. Stop to return to the app.</string>
+    <string name="guide_only">Guide only. This app has no supported action.</string>
+    <string name="guide_clipped">Scroll to show the full label, then ask again.</string>
+    <string name="guide_no_space">Not enough room to draw. Try a larger window.</string>
+    <string name="find">Find</string>
+</resources>

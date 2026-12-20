@@ -1,0 +1,14 @@
+<resources>
+    <string name="step_read_selection">读取“%1$s”的选中状态</string>
+    <string name="screen_no_selection">需要在单选组中找到唯一且完全匹配的可见项目。</string>
+    <string name="screen_selected">“%1$s”已标记为选中。</string>
+    <string name="screen_not_selected">“%1$s”未标记为选中。</string>
+    <string name="step_read_row">读取“%1$s”所在行</string>
+    <string name="step_duration">读取“%1$s”旁边显示的时间</string>
+    <string name="screen_no_duration">需要在屏幕上找到该标题所在的唯一一行，并明确标记时长。</string>
+    <string name="step_search_app">在此应用搜索“%1$s”</string>
+    <string name="screen_no_row">无法确定该标签所在的完整一行。</string>
+    <string name="screen_no_search">需要一个搜索按钮，或一个空白输入框及查找或搜索按钮。可以点按“标签”后分步操作。</string>
+    <string name="step_seek">%1$s直到出现“%2$s”</string>
+    <string name="screen_seek_end">已停止滚动，未找到“%1$s”。</string>
+</resources>
